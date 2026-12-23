@@ -1,0 +1,11 @@
+data_label,segment,advertisers,avg_first_month_roas,retention_month3_pct,retention_month6_pct,retention_month12_pct,avg_12m_cumulative_spend_inr
+SIMULATED,onboarding = Guided setup,446,2.67,82.1,74.4,59.4,155133.04
+SIMULATED,onboarding = Self-serve,554,1.96,65.7,53.2,38.8,106507.93
+SIMULATED,creative_refresh_month1 = False,619,1.96,70.0,58.3,42.8,114995.69
+SIMULATED,creative_refresh_month1 = True,381,2.8,78.0,69.8,56.4,149638.84
+SIMULATED,vertical = Clinic and Healthcare,110,2.38,74.5,63.6,48.2,155371.38
+SIMULATED,vertical = Coaching and Education,164,2.08,70.1,57.3,44.5,124980.35
+SIMULATED,vertical = Home Services,146,2.29,78.1,67.1,49.3,127876.05
+SIMULATED,vertical = Restaurant and Cafe,218,2.35,73.9,62.8,46.8,119142.33
+SIMULATED,vertical = Retail and Fashion,188,2.41,70.7,61.2,50.0,137706.79
+SIMULATED,vertical = Salon and Beauty,174,2.18,71.8,64.9,49.4,115375.26

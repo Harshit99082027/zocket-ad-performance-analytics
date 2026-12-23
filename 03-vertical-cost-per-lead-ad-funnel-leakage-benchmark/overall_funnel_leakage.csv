@@ -1,0 +1,6 @@
+data_label,stage,volume,conversion_from_previous_pct,lost_at_stage
+SIMULATED,Impressions,81697467.0,,0
+SIMULATED,Clicks,1183478.0,1.45,80513989
+SIMULATED,Landing views,978036.0,82.64,205442
+SIMULATED,Leads,80740.0,8.26,897296
+SIMULATED,Qualified leads,43481.0,53.85,37259

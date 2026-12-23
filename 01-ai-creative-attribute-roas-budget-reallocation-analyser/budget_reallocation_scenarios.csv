@@ -1,0 +1,5 @@
+data_label,scenario,spend_moved_inr,revenue_lost_inr,revenue_gained_inr,incremental_revenue_inr,new_blended_roas,roas_uplift_pct
+SIMULATED,Shift 10% of bottom-quartile spend to top-quartile creatives,257242.12,178912.57,1725680.8,1546768.23,3.665,4.05
+SIMULATED,Shift 20% of bottom-quartile spend to top-quartile creatives,514484.24,357825.13,3451361.6,3093536.47,3.808,8.09
+SIMULATED,Shift 20% with stronger diminishing returns (70% marginal ROAS),514484.24,357825.13,2842297.79,2484472.66,3.752,6.5
+SIMULATED,"Pause ROAS below 1.0 creatives, redeploy spend to top-quartile pattern",1964042.7,1127078.18,13175567.08,12048488.9,4.633,31.53

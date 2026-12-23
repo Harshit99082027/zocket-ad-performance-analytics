@@ -1,0 +1,1001 @@
+data_label,advertiser_id,vertical,signup_month,onboarding,creative_refresh_month1,first_month_spend_inr,first_month_roas,first_month_roas_band
+SIMULATED,SIM-ADV-0001,Retail and Fashion,2025-02,Self-serve,True,16133.43,1.13,1.0x to 2.0x
+SIMULATED,SIM-ADV-0002,Salon and Beauty,2025-09,Guided setup,True,9200.25,1.157,1.0x to 2.0x
+SIMULATED,SIM-ADV-0003,Coaching and Education,2025-09,Guided setup,True,9636.98,7.857,Above 3.5x
+SIMULATED,SIM-ADV-0004,Coaching and Education,2025-06,Guided setup,False,4607.97,2.323,2.0x to 3.5x
+SIMULATED,SIM-ADV-0005,Coaching and Education,2025-09,Guided setup,True,23082.91,1.175,1.0x to 2.0x
+SIMULATED,SIM-ADV-0006,Restaurant and Cafe,2025-06,Self-serve,True,7113.89,2.112,2.0x to 3.5x
+SIMULATED,SIM-ADV-0007,Restaurant and Cafe,2025-10,Guided setup,True,31487.46,1.674,1.0x to 2.0x
+SIMULATED,SIM-ADV-0008,Home Services,2025-09,Self-serve,False,23461.54,2.662,2.0x to 3.5x
+SIMULATED,SIM-ADV-0009,Home Services,2025-03,Self-serve,True,18403.61,6.441,Above 3.5x
+SIMULATED,SIM-ADV-0010,Restaurant and Cafe,2025-12,Self-serve,False,6216.17,1.38,1.0x to 2.0x
+SIMULATED,SIM-ADV-0011,Restaurant and Cafe,2025-05,Self-serve,False,18338.46,1.334,1.0x to 2.0x
+SIMULATED,SIM-ADV-0012,Salon and Beauty,2025-01,Self-serve,True,6588.88,1.15,1.0x to 2.0x
+SIMULATED,SIM-ADV-0013,Restaurant and Cafe,2025-06,Self-serve,False,9050.84,1.087,1.0x to 2.0x
+SIMULATED,SIM-ADV-0014,Salon and Beauty,2025-08,Self-serve,True,13919.45,1.767,1.0x to 2.0x
+SIMULATED,SIM-ADV-0015,Clinic and Healthcare,2025-08,Guided setup,False,10495.18,2.103,2.0x to 3.5x
+SIMULATED,SIM-ADV-0016,Restaurant and Cafe,2025-11,Self-serve,True,10994.47,4.684,Above 3.5x
+SIMULATED,SIM-ADV-0017,Coaching and Education,2025-12,Guided setup,True,10738.36,1.084,1.0x to 2.0x
+SIMULATED,SIM-ADV-0018,Home Services,2025-06,Guided setup,False,7528.92,1.442,1.0x to 2.0x
+SIMULATED,SIM-ADV-0019,Restaurant and Cafe,2025-06,Guided setup,False,11036.1,1.108,1.0x to 2.0x
+SIMULATED,SIM-ADV-0020,Salon and Beauty,2025-01,Self-serve,False,9760.95,2.652,2.0x to 3.5x
+SIMULATED,SIM-ADV-0021,Coaching and Education,2025-08,Self-serve,False,15696.67,2.299,2.0x to 3.5x
+SIMULATED,SIM-ADV-0022,Coaching and Education,2025-02,Self-serve,False,3725.28,0.951,Below 1.0x
+SIMULATED,SIM-ADV-0023,Retail and Fashion,2025-05,Guided setup,True,9978.23,6.065,Above 3.5x
+SIMULATED,SIM-ADV-0024,Clinic and Healthcare,2025-09,Guided setup,True,10444.34,2.394,2.0x to 3.5x
+SIMULATED,SIM-ADV-0025,Coaching and Education,2025-01,Self-serve,False,32917.78,1.454,1.0x to 2.0x
+SIMULATED,SIM-ADV-0026,Home Services,2025-10,Guided setup,False,21954.21,1.812,1.0x to 2.0x
+SIMULATED,SIM-ADV-0027,Salon and Beauty,2025-08,Self-serve,False,8843.47,1.985,1.0x to 2.0x
+SIMULATED,SIM-ADV-0028,Salon and Beauty,2025-11,Guided setup,False,15813.59,1.238,1.0x to 2.0x
+SIMULATED,SIM-ADV-0029,Retail and Fashion,2025-03,Self-serve,False,16927.61,1.971,1.0x to 2.0x
+SIMULATED,SIM-ADV-0030,Retail and Fashion,2025-09,Guided setup,True,12334.48,0.677,Below 1.0x
+SIMULATED,SIM-ADV-0031,Salon and Beauty,2025-12,Self-serve,False,12540.35,2.132,2.0x to 3.5x
+SIMULATED,SIM-ADV-0032,Restaurant and Cafe,2025-11,Guided setup,False,7900.85,2.437,2.0x to 3.5x
+SIMULATED,SIM-ADV-0033,Restaurant and Cafe,2025-08,Self-serve,False,19375.65,0.863,Below 1.0x
+SIMULATED,SIM-ADV-0034,Coaching and Education,2025-07,Guided setup,False,13064.75,0.873,Below 1.0x
+SIMULATED,SIM-ADV-0035,Clinic and Healthcare,2025-06,Guided setup,True,8190.61,1.303,1.0x to 2.0x
+SIMULATED,SIM-ADV-0036,Salon and Beauty,2025-01,Self-serve,False,6992.55,2.895,2.0x to 3.5x
+SIMULATED,SIM-ADV-0037,Salon and Beauty,2025-07,Guided setup,True,10478.78,2.238,2.0x to 3.5x
+SIMULATED,SIM-ADV-0038,Home Services,2025-12,Self-serve,False,18740.34,2.8,2.0x to 3.5x
+SIMULATED,SIM-ADV-0039,Salon and Beauty,2025-08,Self-serve,False,19252.5,2.547,2.0x to 3.5x
+SIMULATED,SIM-ADV-0040,Salon and Beauty,2025-02,Self-serve,False,16684.29,5.307,Above 3.5x
+SIMULATED,SIM-ADV-0041,Retail and Fashion,2025-01,Self-serve,False,6282.64,5.716,Above 3.5x
+SIMULATED,SIM-ADV-0042,Clinic and Healthcare,2025-06,Self-serve,False,27518.92,0.4,Below 1.0x
+SIMULATED,SIM-ADV-0043,Coaching and Education,2025-02,Self-serve,False,8653.83,0.53,Below 1.0x
+SIMULATED,SIM-ADV-0044,Salon and Beauty,2025-11,Self-serve,False,3977.16,2.439,2.0x to 3.5x
+SIMULATED,SIM-ADV-0045,Coaching and Education,2025-04,Self-serve,True,18468.07,0.739,Below 1.0x
+SIMULATED,SIM-ADV-0046,Coaching and Education,2025-02,Guided setup,True,12944.4,5.399,Above 3.5x
+SIMULATED,SIM-ADV-0047,Clinic and Healthcare,2025-03,Guided setup,False,10737.72,0.977,Below 1.0x
+SIMULATED,SIM-ADV-0048,Home Services,2025-10,Guided setup,False,16075.34,0.303,Below 1.0x
+SIMULATED,SIM-ADV-0049,Coaching and Education,2025-02,Self-serve,False,7098.15,1.957,1.0x to 2.0x
+SIMULATED,SIM-ADV-0050,Coaching and Education,2025-09,Self-serve,False,3021.99,1.662,1.0x to 2.0x
+SIMULATED,SIM-ADV-0051,Home Services,2025-11,Guided setup,False,11933.87,1.491,1.0x to 2.0x
+SIMULATED,SIM-ADV-0052,Clinic and Healthcare,2025-10,Guided setup,True,7672.11,2.332,2.0x to 3.5x
+SIMULATED,SIM-ADV-0053,Salon and Beauty,2025-10,Self-serve,False,10041.4,1.129,1.0x to 2.0x
+SIMULATED,SIM-ADV-0054,Restaurant and Cafe,2025-08,Guided setup,False,15700.79,6.325,Above 3.5x
+SIMULATED,SIM-ADV-0055,Salon and Beauty,2025-11,Guided setup,True,20988.54,5.563,Above 3.5x
+SIMULATED,SIM-ADV-0056,Clinic and Healthcare,2025-11,Self-serve,True,11456.78,2.707,2.0x to 3.5x
+SIMULATED,SIM-ADV-0057,Restaurant and Cafe,2025-12,Guided setup,True,7629.45,1.971,1.0x to 2.0x
+SIMULATED,SIM-ADV-0058,Restaurant and Cafe,2025-01,Self-serve,True,10846.53,1.383,1.0x to 2.0x
+SIMULATED,SIM-ADV-0059,Restaurant and Cafe,2025-05,Self-serve,False,14003.39,0.508,Below 1.0x
+SIMULATED,SIM-ADV-0060,Restaurant and Cafe,2025-11,Guided setup,False,8786.73,0.572,Below 1.0x
+SIMULATED,SIM-ADV-0061,Home Services,2025-11,Self-serve,False,4072.86,0.997,Below 1.0x
+SIMULATED,SIM-ADV-0062,Clinic and Healthcare,2025-01,Self-serve,False,11616.59,1.038,1.0x to 2.0x
+SIMULATED,SIM-ADV-0063,Coaching and Education,2025-03,Guided setup,True,7072.18,0.542,Below 1.0x
+SIMULATED,SIM-ADV-0064,Coaching and Education,2025-05,Self-serve,False,13928.33,0.991,Below 1.0x
+SIMULATED,SIM-ADV-0065,Restaurant and Cafe,2025-02,Self-serve,False,41330.94,0.991,Below 1.0x
+SIMULATED,SIM-ADV-0066,Restaurant and Cafe,2025-11,Self-serve,True,6616.04,3.185,2.0x to 3.5x
+SIMULATED,SIM-ADV-0067,Coaching and Education,2025-02,Guided setup,True,53722.87,2.053,2.0x to 3.5x
+SIMULATED,SIM-ADV-0068,Home Services,2025-09,Guided setup,True,8111.94,2.175,2.0x to 3.5x
+SIMULATED,SIM-ADV-0069,Retail and Fashion,2025-04,Self-serve,True,20669.05,2.597,2.0x to 3.5x
+SIMULATED,SIM-ADV-0070,Salon and Beauty,2025-12,Guided setup,False,10910.11,1.455,1.0x to 2.0x
+SIMULATED,SIM-ADV-0071,Coaching and Education,2025-09,Self-serve,False,5216.22,2.435,2.0x to 3.5x
+SIMULATED,SIM-ADV-0072,Coaching and Education,2025-07,Self-serve,False,8198.74,0.431,Below 1.0x
+SIMULATED,SIM-ADV-0073,Salon and Beauty,2025-08,Self-serve,True,8444.02,3.209,2.0x to 3.5x
+SIMULATED,SIM-ADV-0074,Coaching and Education,2025-04,Self-serve,False,14648.89,1.161,1.0x to 2.0x
+SIMULATED,SIM-ADV-0075,Coaching and Education,2025-04,Self-serve,False,9905.21,0.96,Below 1.0x
+SIMULATED,SIM-ADV-0076,Retail and Fashion,2025-04,Self-serve,False,23198.67,1.219,1.0x to 2.0x
+SIMULATED,SIM-ADV-0077,Coaching and Education,2025-01,Guided setup,False,9178.82,2.333,2.0x to 3.5x
+SIMULATED,SIM-ADV-0078,Restaurant and Cafe,2025-06,Self-serve,False,6213.06,1.544,1.0x to 2.0x
+SIMULATED,SIM-ADV-0079,Restaurant and Cafe,2025-03,Self-serve,False,12283.42,0.86,Below 1.0x
+SIMULATED,SIM-ADV-0080,Salon and Beauty,2025-02,Self-serve,False,8817.22,1.51,1.0x to 2.0x
+SIMULATED,SIM-ADV-0081,Retail and Fashion,2025-07,Guided setup,False,13865.6,0.781,Below 1.0x
+SIMULATED,SIM-ADV-0082,Salon and Beauty,2025-05,Self-serve,True,8095.14,1.558,1.0x to 2.0x
+SIMULATED,SIM-ADV-0083,Coaching and Education,2025-05,Self-serve,False,15212.01,0.975,Below 1.0x
+SIMULATED,SIM-ADV-0084,Coaching and Education,2025-08,Self-serve,False,5977.61,1.557,1.0x to 2.0x
+SIMULATED,SIM-ADV-0085,Salon and Beauty,2025-04,Self-serve,True,9315.2,2.545,2.0x to 3.5x
+SIMULATED,SIM-ADV-0086,Clinic and Healthcare,2025-12,Self-serve,False,9147.24,0.409,Below 1.0x
+SIMULATED,SIM-ADV-0087,Coaching and Education,2025-09,Self-serve,True,18225.58,2.644,2.0x to 3.5x
+SIMULATED,SIM-ADV-0088,Restaurant and Cafe,2025-07,Self-serve,True,5053.84,4.486,Above 3.5x
+SIMULATED,SIM-ADV-0089,Coaching and Education,2025-06,Self-serve,True,24277.24,1.093,1.0x to 2.0x
+SIMULATED,SIM-ADV-0090,Retail and Fashion,2025-08,Guided setup,True,9977.16,8.153,Above 3.5x
+SIMULATED,SIM-ADV-0091,Salon and Beauty,2025-08,Self-serve,False,15328.06,2.306,2.0x to 3.5x
+SIMULATED,SIM-ADV-0092,Restaurant and Cafe,2025-09,Self-serve,False,6858.48,0.832,Below 1.0x
+SIMULATED,SIM-ADV-0093,Restaurant and Cafe,2025-07,Self-serve,False,12211.82,1.447,1.0x to 2.0x
+SIMULATED,SIM-ADV-0094,Clinic and Healthcare,2025-08,Guided setup,True,12775.55,1.419,1.0x to 2.0x
+SIMULATED,SIM-ADV-0095,Coaching and Education,2025-11,Guided setup,False,4060.56,5.362,Above 3.5x
+SIMULATED,SIM-ADV-0096,Home Services,2025-11,Guided setup,True,12001.87,4.979,Above 3.5x
+SIMULATED,SIM-ADV-0097,Coaching and Education,2025-05,Self-serve,True,27691.59,2.042,2.0x to 3.5x
+SIMULATED,SIM-ADV-0098,Coaching and Education,2025-01,Self-serve,False,16680.32,0.433,Below 1.0x
+SIMULATED,SIM-ADV-0099,Salon and Beauty,2025-07,Self-serve,True,22339.86,2.426,2.0x to 3.5x
+SIMULATED,SIM-ADV-0100,Restaurant and Cafe,2025-05,Self-serve,True,17226.64,1.351,1.0x to 2.0x
+SIMULATED,SIM-ADV-0101,Home Services,2025-01,Self-serve,False,12504.96,0.522,Below 1.0x
+SIMULATED,SIM-ADV-0102,Restaurant and Cafe,2025-10,Self-serve,False,3699.46,0.456,Below 1.0x
+SIMULATED,SIM-ADV-0103,Home Services,2025-03,Guided setup,False,9035.25,0.855,Below 1.0x
+SIMULATED,SIM-ADV-0104,Restaurant and Cafe,2025-07,Guided setup,True,9456.49,0.86,Below 1.0x
+SIMULATED,SIM-ADV-0105,Coaching and Education,2025-11,Self-serve,False,30061.91,1.734,1.0x to 2.0x
+SIMULATED,SIM-ADV-0106,Restaurant and Cafe,2025-08,Guided setup,False,5901.86,3.402,2.0x to 3.5x
+SIMULATED,SIM-ADV-0107,Home Services,2025-01,Guided setup,True,44633.65,1.855,1.0x to 2.0x
+SIMULATED,SIM-ADV-0108,Retail and Fashion,2025-01,Guided setup,True,4341.15,1.633,1.0x to 2.0x
+SIMULATED,SIM-ADV-0109,Restaurant and Cafe,2025-08,Self-serve,True,10149.5,2.568,2.0x to 3.5x
+SIMULATED,SIM-ADV-0110,Retail and Fashion,2025-09,Guided setup,False,7992.53,1.166,1.0x to 2.0x
+SIMULATED,SIM-ADV-0111,Clinic and Healthcare,2025-02,Guided setup,False,15273.87,2.277,2.0x to 3.5x
+SIMULATED,SIM-ADV-0112,Restaurant and Cafe,2025-06,Guided setup,True,3987.34,2.563,2.0x to 3.5x
+SIMULATED,SIM-ADV-0113,Retail and Fashion,2025-02,Self-serve,False,5658.46,2.387,2.0x to 3.5x
+SIMULATED,SIM-ADV-0114,Coaching and Education,2025-01,Self-serve,False,8916.49,3.682,Above 3.5x
+SIMULATED,SIM-ADV-0115,Retail and Fashion,2025-10,Guided setup,True,18546.88,2.59,2.0x to 3.5x
+SIMULATED,SIM-ADV-0116,Clinic and Healthcare,2025-10,Self-serve,False,6889.38,1.382,1.0x to 2.0x
+SIMULATED,SIM-ADV-0117,Restaurant and Cafe,2025-10,Self-serve,False,7879.3,4.242,Above 3.5x
+SIMULATED,SIM-ADV-0118,Retail and Fashion,2025-06,Self-serve,False,13643.5,1.125,1.0x to 2.0x
+SIMULATED,SIM-ADV-0119,Restaurant and Cafe,2025-10,Guided setup,False,8180.98,1.072,1.0x to 2.0x
+SIMULATED,SIM-ADV-0120,Home Services,2025-10,Self-serve,True,14107.97,2.96,2.0x to 3.5x
+SIMULATED,SIM-ADV-0121,Retail and Fashion,2025-07,Self-serve,False,12872.95,0.961,Below 1.0x
+SIMULATED,SIM-ADV-0122,Retail and Fashion,2025-03,Guided setup,True,9577.12,1.965,1.0x to 2.0x
+SIMULATED,SIM-ADV-0123,Coaching and Education,2025-12,Guided setup,True,5855.34,1.918,1.0x to 2.0x
+SIMULATED,SIM-ADV-0124,Restaurant and Cafe,2025-02,Guided setup,False,5856.65,1.409,1.0x to 2.0x
+SIMULATED,SIM-ADV-0125,Restaurant and Cafe,2025-10,Guided setup,False,8059.36,0.785,Below 1.0x
+SIMULATED,SIM-ADV-0126,Retail and Fashion,2025-08,Self-serve,True,17225.89,1.041,1.0x to 2.0x
+SIMULATED,SIM-ADV-0127,Clinic and Healthcare,2025-11,Self-serve,False,9024.71,1.471,1.0x to 2.0x
+SIMULATED,SIM-ADV-0128,Restaurant and Cafe,2025-01,Self-serve,True,21967.41,1.653,1.0x to 2.0x
+SIMULATED,SIM-ADV-0129,Clinic and Healthcare,2025-11,Self-serve,False,14095.37,0.753,Below 1.0x
+SIMULATED,SIM-ADV-0130,Clinic and Healthcare,2025-11,Self-serve,False,20951.0,2.067,2.0x to 3.5x
+SIMULATED,SIM-ADV-0131,Coaching and Education,2025-10,Guided setup,False,65747.42,1.931,1.0x to 2.0x
+SIMULATED,SIM-ADV-0132,Retail and Fashion,2025-01,Self-serve,False,13524.1,1.993,1.0x to 2.0x
+SIMULATED,SIM-ADV-0133,Clinic and Healthcare,2025-01,Self-serve,False,20591.53,1.573,1.0x to 2.0x
+SIMULATED,SIM-ADV-0134,Retail and Fashion,2025-05,Guided setup,False,2884.47,4.307,Above 3.5x
+SIMULATED,SIM-ADV-0135,Retail and Fashion,2025-11,Guided setup,False,14318.84,2.469,2.0x to 3.5x
+SIMULATED,SIM-ADV-0136,Salon and Beauty,2025-08,Self-serve,False,5534.49,1.634,1.0x to 2.0x
+SIMULATED,SIM-ADV-0137,Restaurant and Cafe,2025-06,Guided setup,True,6002.38,4.108,Above 3.5x
+SIMULATED,SIM-ADV-0138,Retail and Fashion,2025-12,Self-serve,False,10623.93,1.906,1.0x to 2.0x
+SIMULATED,SIM-ADV-0139,Retail and Fashion,2025-10,Self-serve,False,19005.76,2.685,2.0x to 3.5x
+SIMULATED,SIM-ADV-0140,Salon and Beauty,2025-11,Self-serve,False,25340.42,0.934,Below 1.0x
+SIMULATED,SIM-ADV-0141,Salon and Beauty,2025-07,Self-serve,False,22753.78,0.849,Below 1.0x
+SIMULATED,SIM-ADV-0142,Coaching and Education,2025-10,Self-serve,False,15933.24,4.002,Above 3.5x
+SIMULATED,SIM-ADV-0143,Retail and Fashion,2025-05,Self-serve,False,18570.28,1.274,1.0x to 2.0x
+SIMULATED,SIM-ADV-0144,Salon and Beauty,2025-10,Self-serve,False,6731.51,1.1,1.0x to 2.0x
+SIMULATED,SIM-ADV-0145,Home Services,2025-06,Guided setup,False,12041.44,0.746,Below 1.0x
+SIMULATED,SIM-ADV-0146,Salon and Beauty,2025-06,Self-serve,True,12998.74,4.378,Above 3.5x
+SIMULATED,SIM-ADV-0147,Salon and Beauty,2025-11,Guided setup,True,8609.03,2.633,2.0x to 3.5x
+SIMULATED,SIM-ADV-0148,Coaching and Education,2025-01,Guided setup,False,12959.05,1.383,1.0x to 2.0x
+SIMULATED,SIM-ADV-0149,Retail and Fashion,2025-12,Guided setup,True,8933.33,2.601,2.0x to 3.5x
+SIMULATED,SIM-ADV-0150,Coaching and Education,2025-11,Self-serve,False,7807.91,1.892,1.0x to 2.0x
+SIMULATED,SIM-ADV-0151,Salon and Beauty,2025-10,Guided setup,False,11369.29,3.023,2.0x to 3.5x
+SIMULATED,SIM-ADV-0152,Coaching and Education,2025-02,Self-serve,False,28257.07,1.737,1.0x to 2.0x
+SIMULATED,SIM-ADV-0153,Clinic and Healthcare,2025-09,Self-serve,False,22375.85,1.631,1.0x to 2.0x
+SIMULATED,SIM-ADV-0154,Home Services,2025-10,Self-serve,False,15913.49,0.694,Below 1.0x
+SIMULATED,SIM-ADV-0155,Restaurant and Cafe,2025-11,Guided setup,True,7957.22,7.448,Above 3.5x
+SIMULATED,SIM-ADV-0156,Clinic and Healthcare,2025-07,Guided setup,True,28539.86,1.769,1.0x to 2.0x
+SIMULATED,SIM-ADV-0157,Restaurant and Cafe,2025-05,Guided setup,False,9969.26,2.003,2.0x to 3.5x
+SIMULATED,SIM-ADV-0158,Coaching and Education,2025-11,Guided setup,False,8865.79,0.343,Below 1.0x
+SIMULATED,SIM-ADV-0159,Clinic and Healthcare,2025-07,Self-serve,False,32634.31,1.529,1.0x to 2.0x
+SIMULATED,SIM-ADV-0160,Salon and Beauty,2025-04,Self-serve,False,10485.98,2.733,2.0x to 3.5x
+SIMULATED,SIM-ADV-0161,Retail and Fashion,2025-06,Self-serve,False,18783.39,2.197,2.0x to 3.5x
+SIMULATED,SIM-ADV-0162,Retail and Fashion,2025-06,Self-serve,False,15231.68,0.829,Below 1.0x
+SIMULATED,SIM-ADV-0163,Retail and Fashion,2025-10,Self-serve,True,10869.14,3.965,Above 3.5x
+SIMULATED,SIM-ADV-0164,Home Services,2025-11,Self-serve,False,16579.32,1.585,1.0x to 2.0x
+SIMULATED,SIM-ADV-0165,Coaching and Education,2025-05,Guided setup,True,18862.66,2.216,2.0x to 3.5x
+SIMULATED,SIM-ADV-0166,Home Services,2025-04,Self-serve,True,10294.1,1.869,1.0x to 2.0x
+SIMULATED,SIM-ADV-0167,Restaurant and Cafe,2025-08,Self-serve,True,32310.34,7.627,Above 3.5x
+SIMULATED,SIM-ADV-0168,Home Services,2025-03,Self-serve,False,9779.98,1.018,1.0x to 2.0x
+SIMULATED,SIM-ADV-0169,Retail and Fashion,2025-12,Guided setup,True,13045.61,3.549,Above 3.5x
+SIMULATED,SIM-ADV-0170,Restaurant and Cafe,2025-05,Self-serve,False,4363.02,6.125,Above 3.5x
+SIMULATED,SIM-ADV-0171,Home Services,2025-01,Self-serve,True,12284.26,1.154,1.0x to 2.0x
+SIMULATED,SIM-ADV-0172,Home Services,2025-01,Self-serve,False,20142.38,2.151,2.0x to 3.5x
+SIMULATED,SIM-ADV-0173,Restaurant and Cafe,2025-01,Guided setup,False,4465.25,4.991,Above 3.5x
+SIMULATED,SIM-ADV-0174,Restaurant and Cafe,2025-01,Guided setup,True,3544.77,0.792,Below 1.0x
+SIMULATED,SIM-ADV-0175,Retail and Fashion,2025-02,Self-serve,True,7872.13,1.405,1.0x to 2.0x
+SIMULATED,SIM-ADV-0176,Coaching and Education,2025-01,Guided setup,True,31145.16,2.141,2.0x to 3.5x
+SIMULATED,SIM-ADV-0177,Retail and Fashion,2025-09,Guided setup,False,7035.12,3.748,Above 3.5x
+SIMULATED,SIM-ADV-0178,Restaurant and Cafe,2025-08,Guided setup,False,12312.0,2.028,2.0x to 3.5x
+SIMULATED,SIM-ADV-0179,Clinic and Healthcare,2025-06,Self-serve,True,5224.11,1.981,1.0x to 2.0x
+SIMULATED,SIM-ADV-0180,Home Services,2025-08,Guided setup,True,14662.07,2.579,2.0x to 3.5x
+SIMULATED,SIM-ADV-0181,Salon and Beauty,2025-10,Self-serve,False,17646.72,0.911,Below 1.0x
+SIMULATED,SIM-ADV-0182,Retail and Fashion,2025-04,Guided setup,False,14307.6,1.653,1.0x to 2.0x
+SIMULATED,SIM-ADV-0183,Salon and Beauty,2025-08,Guided setup,False,8008.96,2.597,2.0x to 3.5x
+SIMULATED,SIM-ADV-0184,Clinic and Healthcare,2025-08,Self-serve,False,12598.11,1.987,1.0x to 2.0x
+SIMULATED,SIM-ADV-0185,Retail and Fashion,2025-06,Guided setup,True,25526.23,2.936,2.0x to 3.5x
+SIMULATED,SIM-ADV-0186,Retail and Fashion,2025-10,Self-serve,True,14862.31,0.807,Below 1.0x
+SIMULATED,SIM-ADV-0187,Retail and Fashion,2025-09,Guided setup,True,38223.16,4.612,Above 3.5x
+SIMULATED,SIM-ADV-0188,Coaching and Education,2025-10,Self-serve,False,16241.24,0.929,Below 1.0x
+SIMULATED,SIM-ADV-0189,Restaurant and Cafe,2025-01,Self-serve,False,14141.08,1.112,1.0x to 2.0x
+SIMULATED,SIM-ADV-0190,Coaching and Education,2025-06,Guided setup,True,22570.05,4.926,Above 3.5x
+SIMULATED,SIM-ADV-0191,Clinic and Healthcare,2025-05,Self-serve,True,5631.85,1.694,1.0x to 2.0x
+SIMULATED,SIM-ADV-0192,Retail and Fashion,2025-01,Self-serve,False,9206.5,1.66,1.0x to 2.0x
+SIMULATED,SIM-ADV-0193,Coaching and Education,2025-04,Self-serve,False,3776.97,1.011,1.0x to 2.0x
+SIMULATED,SIM-ADV-0194,Retail and Fashion,2025-12,Guided setup,False,10301.16,0.799,Below 1.0x
+SIMULATED,SIM-ADV-0195,Restaurant and Cafe,2025-12,Guided setup,False,8418.04,1.52,1.0x to 2.0x
+SIMULATED,SIM-ADV-0196,Retail and Fashion,2025-12,Self-serve,True,4549.02,2.167,2.0x to 3.5x
+SIMULATED,SIM-ADV-0197,Home Services,2025-10,Self-serve,False,16997.49,1.499,1.0x to 2.0x
+SIMULATED,SIM-ADV-0198,Restaurant and Cafe,2025-01,Self-serve,False,8597.6,0.838,Below 1.0x
+SIMULATED,SIM-ADV-0199,Home Services,2025-07,Self-serve,False,2461.92,2.405,2.0x to 3.5x
+SIMULATED,SIM-ADV-0200,Coaching and Education,2025-04,Self-serve,True,14960.63,0.685,Below 1.0x
+SIMULATED,SIM-ADV-0201,Salon and Beauty,2025-01,Self-serve,False,29986.14,1.492,1.0x to 2.0x
+SIMULATED,SIM-ADV-0202,Salon and Beauty,2025-02,Self-serve,False,10810.99,0.723,Below 1.0x
+SIMULATED,SIM-ADV-0203,Coaching and Education,2025-01,Self-serve,True,17165.17,1.26,1.0x to 2.0x
+SIMULATED,SIM-ADV-0204,Restaurant and Cafe,2025-01,Guided setup,False,11963.65,5.418,Above 3.5x
+SIMULATED,SIM-ADV-0205,Retail and Fashion,2025-12,Self-serve,False,10057.55,3.92,Above 3.5x
+SIMULATED,SIM-ADV-0206,Restaurant and Cafe,2025-10,Guided setup,False,19897.81,2.79,2.0x to 3.5x
+SIMULATED,SIM-ADV-0207,Restaurant and Cafe,2025-08,Self-serve,False,8262.4,1.395,1.0x to 2.0x
+SIMULATED,SIM-ADV-0208,Coaching and Education,2025-05,Self-serve,False,11909.37,1.024,1.0x to 2.0x
+SIMULATED,SIM-ADV-0209,Restaurant and Cafe,2025-05,Self-serve,False,30751.44,1.065,1.0x to 2.0x
+SIMULATED,SIM-ADV-0210,Retail and Fashion,2025-08,Self-serve,True,8846.01,2.15,2.0x to 3.5x
+SIMULATED,SIM-ADV-0211,Salon and Beauty,2025-06,Self-serve,False,7781.34,0.759,Below 1.0x
+SIMULATED,SIM-ADV-0212,Home Services,2025-10,Guided setup,False,8847.25,2.166,2.0x to 3.5x
+SIMULATED,SIM-ADV-0213,Coaching and Education,2025-10,Guided setup,True,15148.85,4.753,Above 3.5x
+SIMULATED,SIM-ADV-0214,Retail and Fashion,2025-11,Guided setup,False,7756.93,1.755,1.0x to 2.0x
+SIMULATED,SIM-ADV-0215,Restaurant and Cafe,2025-09,Guided setup,True,7094.89,1.035,1.0x to 2.0x
+SIMULATED,SIM-ADV-0216,Clinic and Healthcare,2025-04,Guided setup,False,13763.4,2.704,2.0x to 3.5x
+SIMULATED,SIM-ADV-0217,Salon and Beauty,2025-12,Self-serve,True,5380.85,2.815,2.0x to 3.5x
+SIMULATED,SIM-ADV-0218,Restaurant and Cafe,2025-05,Self-serve,False,6330.55,2.144,2.0x to 3.5x
+SIMULATED,SIM-ADV-0219,Retail and Fashion,2025-07,Self-serve,False,6063.28,0.66,Below 1.0x
+SIMULATED,SIM-ADV-0220,Restaurant and Cafe,2025-08,Guided setup,False,7421.73,3.843,Above 3.5x
+SIMULATED,SIM-ADV-0221,Home Services,2025-06,Self-serve,False,4129.88,2.813,2.0x to 3.5x
+SIMULATED,SIM-ADV-0222,Restaurant and Cafe,2025-01,Guided setup,False,17787.31,1.079,1.0x to 2.0x
+SIMULATED,SIM-ADV-0223,Home Services,2025-06,Self-serve,True,11672.96,1.902,1.0x to 2.0x
+SIMULATED,SIM-ADV-0224,Restaurant and Cafe,2025-07,Guided setup,False,5909.08,1.266,1.0x to 2.0x
+SIMULATED,SIM-ADV-0225,Coaching and Education,2025-01,Guided setup,True,6133.66,2.393,2.0x to 3.5x
+SIMULATED,SIM-ADV-0226,Restaurant and Cafe,2025-04,Self-serve,True,3878.67,0.866,Below 1.0x
+SIMULATED,SIM-ADV-0227,Retail and Fashion,2025-09,Guided setup,True,17170.25,1.729,1.0x to 2.0x
+SIMULATED,SIM-ADV-0228,Restaurant and Cafe,2025-04,Guided setup,False,3943.53,3.409,2.0x to 3.5x
+SIMULATED,SIM-ADV-0229,Coaching and Education,2025-04,Self-serve,True,17945.49,1.268,1.0x to 2.0x
+SIMULATED,SIM-ADV-0230,Home Services,2025-01,Guided setup,True,5767.04,2.628,2.0x to 3.5x
+SIMULATED,SIM-ADV-0231,Salon and Beauty,2025-06,Self-serve,True,15385.92,2.359,2.0x to 3.5x
+SIMULATED,SIM-ADV-0232,Retail and Fashion,2025-10,Guided setup,True,8666.21,4.297,Above 3.5x
+SIMULATED,SIM-ADV-0233,Retail and Fashion,2025-09,Self-serve,False,8863.42,0.729,Below 1.0x
+SIMULATED,SIM-ADV-0234,Retail and Fashion,2025-06,Self-serve,True,22422.33,1.211,1.0x to 2.0x
+SIMULATED,SIM-ADV-0235,Retail and Fashion,2025-01,Guided setup,False,16276.75,3.064,2.0x to 3.5x
+SIMULATED,SIM-ADV-0236,Salon and Beauty,2025-12,Self-serve,False,6630.28,1.048,1.0x to 2.0x
+SIMULATED,SIM-ADV-0237,Salon and Beauty,2025-12,Guided setup,True,19482.7,4.092,Above 3.5x
+SIMULATED,SIM-ADV-0238,Retail and Fashion,2025-08,Guided setup,True,10954.63,1.966,1.0x to 2.0x
+SIMULATED,SIM-ADV-0239,Coaching and Education,2025-08,Self-serve,False,11704.92,1.829,1.0x to 2.0x
+SIMULATED,SIM-ADV-0240,Home Services,2025-05,Guided setup,True,3273.36,1.258,1.0x to 2.0x
+SIMULATED,SIM-ADV-0241,Salon and Beauty,2025-03,Guided setup,True,18095.87,0.499,Below 1.0x
+SIMULATED,SIM-ADV-0242,Salon and Beauty,2025-11,Self-serve,False,6497.0,4.075,Above 3.5x
+SIMULATED,SIM-ADV-0243,Salon and Beauty,2025-10,Self-serve,False,8923.11,1.126,1.0x to 2.0x
+SIMULATED,SIM-ADV-0244,Clinic and Healthcare,2025-11,Self-serve,True,12177.94,2.439,2.0x to 3.5x
+SIMULATED,SIM-ADV-0245,Home Services,2025-02,Self-serve,False,29059.67,0.262,Below 1.0x
+SIMULATED,SIM-ADV-0246,Home Services,2025-12,Self-serve,False,10300.3,1.289,1.0x to 2.0x
+SIMULATED,SIM-ADV-0247,Salon and Beauty,2025-03,Self-serve,False,6648.75,2.41,2.0x to 3.5x
+SIMULATED,SIM-ADV-0248,Restaurant and Cafe,2025-05,Guided setup,False,15480.84,1.365,1.0x to 2.0x
+SIMULATED,SIM-ADV-0249,Retail and Fashion,2025-09,Self-serve,False,4231.82,0.599,Below 1.0x
+SIMULATED,SIM-ADV-0250,Home Services,2025-02,Self-serve,True,21903.79,2.271,2.0x to 3.5x
+SIMULATED,SIM-ADV-0251,Salon and Beauty,2025-07,Guided setup,False,11959.55,1.328,1.0x to 2.0x
+SIMULATED,SIM-ADV-0252,Clinic and Healthcare,2025-01,Self-serve,True,15798.72,7.141,Above 3.5x
+SIMULATED,SIM-ADV-0253,Restaurant and Cafe,2025-08,Self-serve,False,14792.6,1.295,1.0x to 2.0x
+SIMULATED,SIM-ADV-0254,Retail and Fashion,2025-08,Self-serve,False,5704.36,0.862,Below 1.0x
+SIMULATED,SIM-ADV-0255,Home Services,2025-05,Guided setup,False,5722.59,2.114,2.0x to 3.5x
+SIMULATED,SIM-ADV-0256,Coaching and Education,2025-08,Guided setup,True,26810.4,3.119,2.0x to 3.5x
+SIMULATED,SIM-ADV-0257,Salon and Beauty,2025-04,Self-serve,False,4764.54,1.158,1.0x to 2.0x
+SIMULATED,SIM-ADV-0258,Retail and Fashion,2025-05,Self-serve,False,20588.15,3.191,2.0x to 3.5x
+SIMULATED,SIM-ADV-0259,Retail and Fashion,2025-03,Guided setup,True,17754.92,2.55,2.0x to 3.5x
+SIMULATED,SIM-ADV-0260,Retail and Fashion,2025-12,Self-serve,True,16419.01,1.191,1.0x to 2.0x
+SIMULATED,SIM-ADV-0261,Salon and Beauty,2025-11,Self-serve,False,7954.27,2.612,2.0x to 3.5x
+SIMULATED,SIM-ADV-0262,Home Services,2025-01,Self-serve,True,10603.1,3.325,2.0x to 3.5x
+SIMULATED,SIM-ADV-0263,Restaurant and Cafe,2025-01,Self-serve,True,18897.37,2.834,2.0x to 3.5x
+SIMULATED,SIM-ADV-0264,Salon and Beauty,2025-04,Self-serve,False,7772.23,0.871,Below 1.0x
+SIMULATED,SIM-ADV-0265,Restaurant and Cafe,2025-07,Self-serve,False,21741.98,2.685,2.0x to 3.5x
+SIMULATED,SIM-ADV-0266,Home Services,2025-03,Guided setup,False,15997.48,1.627,1.0x to 2.0x
+SIMULATED,SIM-ADV-0267,Home Services,2025-01,Guided setup,False,7551.36,0.933,Below 1.0x
+SIMULATED,SIM-ADV-0268,Coaching and Education,2025-03,Self-serve,False,6142.0,0.355,Below 1.0x
+SIMULATED,SIM-ADV-0269,Coaching and Education,2025-12,Self-serve,True,17707.2,3.763,Above 3.5x
+SIMULATED,SIM-ADV-0270,Restaurant and Cafe,2025-04,Guided setup,False,8104.84,1.432,1.0x to 2.0x
+SIMULATED,SIM-ADV-0271,Salon and Beauty,2025-05,Self-serve,True,7518.69,1.806,1.0x to 2.0x
+SIMULATED,SIM-ADV-0272,Coaching and Education,2025-12,Self-serve,True,37141.41,1.041,1.0x to 2.0x
+SIMULATED,SIM-ADV-0273,Salon and Beauty,2025-04,Self-serve,True,14915.12,1.638,1.0x to 2.0x
+SIMULATED,SIM-ADV-0274,Clinic and Healthcare,2025-05,Guided setup,True,3831.0,4.476,Above 3.5x
+SIMULATED,SIM-ADV-0275,Restaurant and Cafe,2025-05,Self-serve,False,26498.9,1.379,1.0x to 2.0x
+SIMULATED,SIM-ADV-0276,Coaching and Education,2025-01,Self-serve,False,10130.98,1.82,1.0x to 2.0x
+SIMULATED,SIM-ADV-0277,Salon and Beauty,2025-08,Self-serve,False,4442.49,2.741,2.0x to 3.5x
+SIMULATED,SIM-ADV-0278,Restaurant and Cafe,2025-03,Self-serve,False,6356.53,1.403,1.0x to 2.0x
+SIMULATED,SIM-ADV-0279,Home Services,2025-06,Guided setup,False,3230.21,2.208,2.0x to 3.5x
+SIMULATED,SIM-ADV-0280,Coaching and Education,2025-09,Guided setup,False,13895.99,2.474,2.0x to 3.5x
+SIMULATED,SIM-ADV-0281,Retail and Fashion,2025-08,Guided setup,True,13309.01,0.707,Below 1.0x
+SIMULATED,SIM-ADV-0282,Restaurant and Cafe,2025-07,Self-serve,True,41384.59,2.349,2.0x to 3.5x
+SIMULATED,SIM-ADV-0283,Retail and Fashion,2025-06,Guided setup,False,5159.48,4.168,Above 3.5x
+SIMULATED,SIM-ADV-0284,Retail and Fashion,2025-04,Self-serve,False,10882.02,1.294,1.0x to 2.0x
+SIMULATED,SIM-ADV-0285,Coaching and Education,2025-07,Guided setup,True,7413.25,1.695,1.0x to 2.0x
+SIMULATED,SIM-ADV-0286,Coaching and Education,2025-09,Self-serve,True,13415.69,1.437,1.0x to 2.0x
+SIMULATED,SIM-ADV-0287,Restaurant and Cafe,2025-04,Self-serve,False,36426.83,3.101,2.0x to 3.5x
+SIMULATED,SIM-ADV-0288,Salon and Beauty,2025-08,Self-serve,False,9481.55,2.008,2.0x to 3.5x
+SIMULATED,SIM-ADV-0289,Retail and Fashion,2025-01,Guided setup,True,26865.88,4.669,Above 3.5x
+SIMULATED,SIM-ADV-0290,Retail and Fashion,2025-09,Self-serve,True,9368.33,1.293,1.0x to 2.0x
+SIMULATED,SIM-ADV-0291,Restaurant and Cafe,2025-08,Guided setup,False,11139.92,0.954,Below 1.0x
+SIMULATED,SIM-ADV-0292,Restaurant and Cafe,2025-07,Guided setup,False,32988.79,1.608,1.0x to 2.0x
+SIMULATED,SIM-ADV-0293,Home Services,2025-11,Self-serve,False,13944.29,1.231,1.0x to 2.0x
+SIMULATED,SIM-ADV-0294,Restaurant and Cafe,2025-09,Self-serve,False,10165.86,2.225,2.0x to 3.5x
+SIMULATED,SIM-ADV-0295,Clinic and Healthcare,2025-11,Self-serve,False,8323.46,0.624,Below 1.0x
+SIMULATED,SIM-ADV-0296,Salon and Beauty,2025-06,Guided setup,True,1937.48,4.087,Above 3.5x
+SIMULATED,SIM-ADV-0297,Clinic and Healthcare,2025-06,Self-serve,True,9514.55,4.878,Above 3.5x
+SIMULATED,SIM-ADV-0298,Coaching and Education,2025-08,Self-serve,False,10228.3,0.977,Below 1.0x
+SIMULATED,SIM-ADV-0299,Coaching and Education,2025-05,Guided setup,True,12076.14,1.91,1.0x to 2.0x
+SIMULATED,SIM-ADV-0300,Restaurant and Cafe,2025-12,Guided setup,True,23653.59,1.355,1.0x to 2.0x
+SIMULATED,SIM-ADV-0301,Home Services,2025-05,Self-serve,False,8777.53,3.586,Above 3.5x
+SIMULATED,SIM-ADV-0302,Salon and Beauty,2025-10,Self-serve,True,7792.73,2.413,2.0x to 3.5x
+SIMULATED,SIM-ADV-0303,Salon and Beauty,2025-06,Self-serve,False,8896.17,0.53,Below 1.0x
+SIMULATED,SIM-ADV-0304,Restaurant and Cafe,2025-08,Guided setup,False,20012.63,2.561,2.0x to 3.5x
+SIMULATED,SIM-ADV-0305,Salon and Beauty,2025-12,Self-serve,False,6403.05,1.964,1.0x to 2.0x
+SIMULATED,SIM-ADV-0306,Retail and Fashion,2025-08,Self-serve,False,17402.28,4.516,Above 3.5x
+SIMULATED,SIM-ADV-0307,Coaching and Education,2025-03,Self-serve,False,10790.94,0.46,Below 1.0x
+SIMULATED,SIM-ADV-0308,Salon and Beauty,2025-10,Self-serve,False,12928.84,1.089,1.0x to 2.0x
+SIMULATED,SIM-ADV-0309,Restaurant and Cafe,2025-08,Guided setup,False,14216.58,2.856,2.0x to 3.5x
+SIMULATED,SIM-ADV-0310,Home Services,2025-12,Guided setup,True,11686.96,2.676,2.0x to 3.5x
+SIMULATED,SIM-ADV-0311,Restaurant and Cafe,2025-05,Self-serve,False,6446.82,0.945,Below 1.0x
+SIMULATED,SIM-ADV-0312,Coaching and Education,2025-01,Self-serve,True,6908.87,1.374,1.0x to 2.0x
+SIMULATED,SIM-ADV-0313,Restaurant and Cafe,2025-05,Self-serve,False,12944.78,2.751,2.0x to 3.5x
+SIMULATED,SIM-ADV-0314,Restaurant and Cafe,2025-06,Self-serve,False,5275.85,1.739,1.0x to 2.0x
+SIMULATED,SIM-ADV-0315,Retail and Fashion,2025-02,Guided setup,False,3149.45,1.213,1.0x to 2.0x
+SIMULATED,SIM-ADV-0316,Coaching and Education,2025-06,Guided setup,False,23298.01,2.338,2.0x to 3.5x
+SIMULATED,SIM-ADV-0317,Retail and Fashion,2025-01,Self-serve,False,9271.9,2.35,2.0x to 3.5x
+SIMULATED,SIM-ADV-0318,Clinic and Healthcare,2025-11,Self-serve,False,10210.67,1.138,1.0x to 2.0x
+SIMULATED,SIM-ADV-0319,Salon and Beauty,2025-02,Self-serve,False,5398.16,2.132,2.0x to 3.5x
+SIMULATED,SIM-ADV-0320,Retail and Fashion,2025-07,Self-serve,False,29214.76,2.618,2.0x to 3.5x
+SIMULATED,SIM-ADV-0321,Retail and Fashion,2025-08,Guided setup,False,6519.29,1.484,1.0x to 2.0x
+SIMULATED,SIM-ADV-0322,Coaching and Education,2025-10,Guided setup,False,20164.25,2.54,2.0x to 3.5x
+SIMULATED,SIM-ADV-0323,Clinic and Healthcare,2025-11,Guided setup,True,14282.65,3.163,2.0x to 3.5x
+SIMULATED,SIM-ADV-0324,Salon and Beauty,2025-06,Guided setup,True,9196.76,1.449,1.0x to 2.0x
+SIMULATED,SIM-ADV-0325,Retail and Fashion,2025-07,Self-serve,False,28842.15,1.157,1.0x to 2.0x
+SIMULATED,SIM-ADV-0326,Home Services,2025-02,Guided setup,False,11969.19,1.397,1.0x to 2.0x
+SIMULATED,SIM-ADV-0327,Restaurant and Cafe,2025-08,Self-serve,True,11764.5,4.734,Above 3.5x
+SIMULATED,SIM-ADV-0328,Retail and Fashion,2025-10,Self-serve,False,10466.64,0.832,Below 1.0x
+SIMULATED,SIM-ADV-0329,Restaurant and Cafe,2025-12,Guided setup,False,15169.11,0.939,Below 1.0x
+SIMULATED,SIM-ADV-0330,Salon and Beauty,2025-02,Self-serve,False,20664.31,1.237,1.0x to 2.0x
+SIMULATED,SIM-ADV-0331,Salon and Beauty,2025-03,Self-serve,False,16135.31,1.782,1.0x to 2.0x
+SIMULATED,SIM-ADV-0332,Salon and Beauty,2025-10,Guided setup,True,12472.26,2.866,2.0x to 3.5x
+SIMULATED,SIM-ADV-0333,Coaching and Education,2025-02,Self-serve,False,44908.4,1.669,1.0x to 2.0x
+SIMULATED,SIM-ADV-0334,Restaurant and Cafe,2025-05,Self-serve,False,9193.09,1.283,1.0x to 2.0x
+SIMULATED,SIM-ADV-0335,Retail and Fashion,2025-08,Guided setup,True,10217.42,1.699,1.0x to 2.0x
+SIMULATED,SIM-ADV-0336,Restaurant and Cafe,2025-01,Guided setup,True,9575.46,1.015,1.0x to 2.0x
+SIMULATED,SIM-ADV-0337,Retail and Fashion,2025-04,Self-serve,False,4773.8,2.198,2.0x to 3.5x
+SIMULATED,SIM-ADV-0338,Salon and Beauty,2025-01,Guided setup,True,6950.73,4.294,Above 3.5x
+SIMULATED,SIM-ADV-0339,Salon and Beauty,2025-07,Guided setup,False,9154.52,0.961,Below 1.0x
+SIMULATED,SIM-ADV-0340,Salon and Beauty,2025-01,Self-serve,False,5536.81,1.247,1.0x to 2.0x
+SIMULATED,SIM-ADV-0341,Coaching and Education,2025-08,Self-serve,False,4284.51,1.258,1.0x to 2.0x
+SIMULATED,SIM-ADV-0342,Retail and Fashion,2025-09,Guided setup,False,14092.48,1.032,1.0x to 2.0x
+SIMULATED,SIM-ADV-0343,Coaching and Education,2025-10,Guided setup,True,25529.02,1.769,1.0x to 2.0x
+SIMULATED,SIM-ADV-0344,Retail and Fashion,2025-03,Self-serve,False,18699.29,0.501,Below 1.0x
+SIMULATED,SIM-ADV-0345,Restaurant and Cafe,2025-01,Guided setup,True,35777.65,1.95,1.0x to 2.0x
+SIMULATED,SIM-ADV-0346,Salon and Beauty,2025-06,Guided setup,False,38912.09,1.676,1.0x to 2.0x
+SIMULATED,SIM-ADV-0347,Salon and Beauty,2025-01,Self-serve,True,9365.76,1.762,1.0x to 2.0x
+SIMULATED,SIM-ADV-0348,Salon and Beauty,2025-09,Self-serve,True,20038.05,1.8,1.0x to 2.0x
+SIMULATED,SIM-ADV-0349,Restaurant and Cafe,2025-05,Guided setup,True,18668.74,1.496,1.0x to 2.0x
+SIMULATED,SIM-ADV-0350,Retail and Fashion,2025-01,Self-serve,False,5212.43,1.965,1.0x to 2.0x
+SIMULATED,SIM-ADV-0351,Coaching and Education,2025-07,Guided setup,True,8917.25,3.024,2.0x to 3.5x
+SIMULATED,SIM-ADV-0352,Restaurant and Cafe,2025-07,Self-serve,False,9509.71,1.416,1.0x to 2.0x
+SIMULATED,SIM-ADV-0353,Salon and Beauty,2025-01,Guided setup,False,42570.48,3.056,2.0x to 3.5x
+SIMULATED,SIM-ADV-0354,Home Services,2025-09,Self-serve,True,8172.95,3.614,Above 3.5x
+SIMULATED,SIM-ADV-0355,Coaching and Education,2025-12,Self-serve,True,17713.51,1.68,1.0x to 2.0x
+SIMULATED,SIM-ADV-0356,Salon and Beauty,2025-08,Guided setup,False,6188.77,3.136,2.0x to 3.5x
+SIMULATED,SIM-ADV-0357,Coaching and Education,2025-07,Self-serve,False,5169.91,4.943,Above 3.5x
+SIMULATED,SIM-ADV-0358,Retail and Fashion,2025-05,Self-serve,False,5491.18,0.847,Below 1.0x
+SIMULATED,SIM-ADV-0359,Clinic and Healthcare,2025-09,Self-serve,False,11870.31,0.776,Below 1.0x
+SIMULATED,SIM-ADV-0360,Clinic and Healthcare,2025-02,Guided setup,True,12235.99,5.093,Above 3.5x
+SIMULATED,SIM-ADV-0361,Restaurant and Cafe,2025-10,Guided setup,True,7074.75,1.868,1.0x to 2.0x
+SIMULATED,SIM-ADV-0362,Home Services,2025-04,Guided setup,False,8240.12,3.107,2.0x to 3.5x
+SIMULATED,SIM-ADV-0363,Restaurant and Cafe,2025-11,Self-serve,False,8660.58,6.059,Above 3.5x
+SIMULATED,SIM-ADV-0364,Restaurant and Cafe,2025-02,Self-serve,False,15030.76,0.645,Below 1.0x
+SIMULATED,SIM-ADV-0365,Home Services,2025-04,Guided setup,False,3551.11,1.825,1.0x to 2.0x
+SIMULATED,SIM-ADV-0366,Restaurant and Cafe,2025-04,Guided setup,False,15301.09,1.401,1.0x to 2.0x
+SIMULATED,SIM-ADV-0367,Clinic and Healthcare,2025-05,Guided setup,True,5347.07,7.669,Above 3.5x
+SIMULATED,SIM-ADV-0368,Salon and Beauty,2025-01,Guided setup,True,28071.91,1.681,1.0x to 2.0x
+SIMULATED,SIM-ADV-0369,Salon and Beauty,2025-12,Self-serve,False,20085.01,1.851,1.0x to 2.0x
+SIMULATED,SIM-ADV-0370,Coaching and Education,2025-07,Self-serve,False,27514.98,1.3,1.0x to 2.0x
+SIMULATED,SIM-ADV-0371,Home Services,2025-02,Self-serve,False,2120.53,3.208,2.0x to 3.5x
+SIMULATED,SIM-ADV-0372,Retail and Fashion,2025-09,Self-serve,False,28075.93,1.566,1.0x to 2.0x
+SIMULATED,SIM-ADV-0373,Restaurant and Cafe,2025-11,Guided setup,True,13718.75,3.135,2.0x to 3.5x
+SIMULATED,SIM-ADV-0374,Retail and Fashion,2025-08,Self-serve,False,35104.97,7.349,Above 3.5x
+SIMULATED,SIM-ADV-0375,Restaurant and Cafe,2025-09,Guided setup,True,10399.07,1.976,1.0x to 2.0x
+SIMULATED,SIM-ADV-0376,Retail and Fashion,2025-06,Self-serve,False,8328.61,1.22,1.0x to 2.0x
+SIMULATED,SIM-ADV-0377,Home Services,2025-02,Guided setup,False,12067.09,0.479,Below 1.0x
+SIMULATED,SIM-ADV-0378,Home Services,2025-03,Self-serve,True,12141.09,2.091,2.0x to 3.5x
+SIMULATED,SIM-ADV-0379,Home Services,2025-10,Guided setup,False,14384.04,0.929,Below 1.0x
+SIMULATED,SIM-ADV-0380,Home Services,2025-01,Guided setup,False,3505.77,1.911,1.0x to 2.0x
+SIMULATED,SIM-ADV-0381,Home Services,2025-11,Self-serve,False,7440.74,1.163,1.0x to 2.0x
+SIMULATED,SIM-ADV-0382,Home Services,2025-01,Guided setup,True,13159.36,1.051,1.0x to 2.0x
+SIMULATED,SIM-ADV-0383,Retail and Fashion,2025-06,Self-serve,False,7720.04,1.363,1.0x to 2.0x
+SIMULATED,SIM-ADV-0384,Coaching and Education,2025-08,Guided setup,True,18724.16,2.005,2.0x to 3.5x
+SIMULATED,SIM-ADV-0385,Home Services,2025-06,Self-serve,False,3816.59,1.312,1.0x to 2.0x
+SIMULATED,SIM-ADV-0386,Restaurant and Cafe,2025-04,Guided setup,True,6570.98,4.213,Above 3.5x
+SIMULATED,SIM-ADV-0387,Restaurant and Cafe,2025-02,Self-serve,False,5390.12,0.89,Below 1.0x
+SIMULATED,SIM-ADV-0388,Salon and Beauty,2025-12,Self-serve,False,17016.28,0.854,Below 1.0x
+SIMULATED,SIM-ADV-0389,Retail and Fashion,2025-03,Self-serve,True,9081.47,1.404,1.0x to 2.0x
+SIMULATED,SIM-ADV-0390,Home Services,2025-11,Guided setup,False,17681.98,4.183,Above 3.5x
+SIMULATED,SIM-ADV-0391,Clinic and Healthcare,2025-05,Guided setup,True,29308.68,2.99,2.0x to 3.5x
+SIMULATED,SIM-ADV-0392,Clinic and Healthcare,2025-07,Guided setup,True,15802.88,3.333,2.0x to 3.5x
+SIMULATED,SIM-ADV-0393,Coaching and Education,2025-08,Self-serve,True,6565.14,1.958,1.0x to 2.0x
+SIMULATED,SIM-ADV-0394,Coaching and Education,2025-01,Guided setup,False,17323.58,1.33,1.0x to 2.0x
+SIMULATED,SIM-ADV-0395,Retail and Fashion,2025-04,Self-serve,True,20913.53,0.587,Below 1.0x
+SIMULATED,SIM-ADV-0396,Clinic and Healthcare,2025-01,Guided setup,True,13112.83,0.801,Below 1.0x
+SIMULATED,SIM-ADV-0397,Home Services,2025-04,Self-serve,False,14642.93,3.116,2.0x to 3.5x
+SIMULATED,SIM-ADV-0398,Restaurant and Cafe,2025-05,Self-serve,False,11929.87,1.46,1.0x to 2.0x
+SIMULATED,SIM-ADV-0399,Salon and Beauty,2025-01,Guided setup,True,12370.79,2.693,2.0x to 3.5x
+SIMULATED,SIM-ADV-0400,Home Services,2025-06,Guided setup,True,46178.85,1.906,1.0x to 2.0x
+SIMULATED,SIM-ADV-0401,Retail and Fashion,2025-10,Guided setup,False,9796.97,4.594,Above 3.5x
+SIMULATED,SIM-ADV-0402,Salon and Beauty,2025-01,Guided setup,True,5878.13,2.935,2.0x to 3.5x
+SIMULATED,SIM-ADV-0403,Clinic and Healthcare,2025-11,Self-serve,True,7719.49,2.143,2.0x to 3.5x
+SIMULATED,SIM-ADV-0404,Restaurant and Cafe,2025-08,Guided setup,False,12521.21,2.757,2.0x to 3.5x
+SIMULATED,SIM-ADV-0405,Coaching and Education,2025-04,Self-serve,False,7490.22,1.781,1.0x to 2.0x
+SIMULATED,SIM-ADV-0406,Restaurant and Cafe,2025-11,Self-serve,True,7928.37,0.522,Below 1.0x
+SIMULATED,SIM-ADV-0407,Salon and Beauty,2025-06,Self-serve,False,11628.12,1.871,1.0x to 2.0x
+SIMULATED,SIM-ADV-0408,Restaurant and Cafe,2025-12,Self-serve,False,11988.51,1.247,1.0x to 2.0x
+SIMULATED,SIM-ADV-0409,Restaurant and Cafe,2025-01,Self-serve,False,4998.74,1.085,1.0x to 2.0x
+SIMULATED,SIM-ADV-0410,Restaurant and Cafe,2025-05,Guided setup,True,14189.29,1.308,1.0x to 2.0x
+SIMULATED,SIM-ADV-0411,Home Services,2025-12,Self-serve,False,31743.56,0.786,Below 1.0x
+SIMULATED,SIM-ADV-0412,Salon and Beauty,2025-06,Self-serve,True,5622.03,0.944,Below 1.0x
+SIMULATED,SIM-ADV-0413,Retail and Fashion,2025-04,Guided setup,True,19490.31,2.109,2.0x to 3.5x
+SIMULATED,SIM-ADV-0414,Coaching and Education,2025-06,Self-serve,False,9966.62,2.188,2.0x to 3.5x
+SIMULATED,SIM-ADV-0415,Coaching and Education,2025-01,Self-serve,False,34161.29,1.28,1.0x to 2.0x
+SIMULATED,SIM-ADV-0416,Restaurant and Cafe,2025-12,Self-serve,False,2365.76,1.498,1.0x to 2.0x
+SIMULATED,SIM-ADV-0417,Retail and Fashion,2025-05,Guided setup,True,11011.18,3.815,Above 3.5x
+SIMULATED,SIM-ADV-0418,Coaching and Education,2025-05,Guided setup,True,28553.28,0.996,Below 1.0x
+SIMULATED,SIM-ADV-0419,Salon and Beauty,2025-08,Self-serve,False,20659.96,1.251,1.0x to 2.0x
+SIMULATED,SIM-ADV-0420,Coaching and Education,2025-07,Self-serve,False,7524.01,9.656,Above 3.5x
+SIMULATED,SIM-ADV-0421,Restaurant and Cafe,2025-04,Guided setup,False,5678.44,4.507,Above 3.5x
+SIMULATED,SIM-ADV-0422,Restaurant and Cafe,2025-01,Guided setup,True,14021.2,3.34,2.0x to 3.5x
+SIMULATED,SIM-ADV-0423,Restaurant and Cafe,2025-10,Guided setup,True,14519.31,2.742,2.0x to 3.5x
+SIMULATED,SIM-ADV-0424,Salon and Beauty,2025-01,Self-serve,False,17565.46,2.216,2.0x to 3.5x
+SIMULATED,SIM-ADV-0425,Salon and Beauty,2025-11,Guided setup,False,10201.56,10.111,Above 3.5x
+SIMULATED,SIM-ADV-0426,Restaurant and Cafe,2025-06,Self-serve,False,13402.96,1.16,1.0x to 2.0x
+SIMULATED,SIM-ADV-0427,Coaching and Education,2025-02,Self-serve,False,15849.44,1.852,1.0x to 2.0x
+SIMULATED,SIM-ADV-0428,Retail and Fashion,2025-10,Self-serve,True,12483.68,5.42,Above 3.5x
+SIMULATED,SIM-ADV-0429,Coaching and Education,2025-09,Guided setup,False,14267.31,2.738,2.0x to 3.5x
+SIMULATED,SIM-ADV-0430,Retail and Fashion,2025-11,Self-serve,False,21906.45,1.403,1.0x to 2.0x
+SIMULATED,SIM-ADV-0431,Clinic and Healthcare,2025-01,Guided setup,True,18928.27,3.695,Above 3.5x
+SIMULATED,SIM-ADV-0432,Retail and Fashion,2025-04,Self-serve,False,4935.67,2.54,2.0x to 3.5x
+SIMULATED,SIM-ADV-0433,Coaching and Education,2025-04,Self-serve,False,6768.63,0.482,Below 1.0x
+SIMULATED,SIM-ADV-0434,Restaurant and Cafe,2025-04,Self-serve,False,9966.26,2.18,2.0x to 3.5x
+SIMULATED,SIM-ADV-0435,Retail and Fashion,2025-02,Self-serve,False,13139.08,1.528,1.0x to 2.0x
+SIMULATED,SIM-ADV-0436,Salon and Beauty,2025-06,Self-serve,True,8424.74,7.408,Above 3.5x
+SIMULATED,SIM-ADV-0437,Home Services,2025-07,Self-serve,False,14326.71,3.787,Above 3.5x
+SIMULATED,SIM-ADV-0438,Restaurant and Cafe,2025-08,Guided setup,False,6771.97,4.677,Above 3.5x
+SIMULATED,SIM-ADV-0439,Salon and Beauty,2025-12,Guided setup,False,9601.79,1.408,1.0x to 2.0x
+SIMULATED,SIM-ADV-0440,Restaurant and Cafe,2025-07,Self-serve,False,16154.56,0.348,Below 1.0x
+SIMULATED,SIM-ADV-0441,Coaching and Education,2025-04,Guided setup,True,17828.0,2.029,2.0x to 3.5x
+SIMULATED,SIM-ADV-0442,Restaurant and Cafe,2025-07,Self-serve,False,12590.22,0.894,Below 1.0x
+SIMULATED,SIM-ADV-0443,Salon and Beauty,2025-01,Self-serve,True,5891.18,1.432,1.0x to 2.0x
+SIMULATED,SIM-ADV-0444,Salon and Beauty,2025-06,Guided setup,True,9081.6,5.718,Above 3.5x
+SIMULATED,SIM-ADV-0445,Clinic and Healthcare,2025-04,Self-serve,False,7959.95,7.021,Above 3.5x
+SIMULATED,SIM-ADV-0446,Restaurant and Cafe,2025-06,Self-serve,True,28287.71,1.604,1.0x to 2.0x
+SIMULATED,SIM-ADV-0447,Retail and Fashion,2025-01,Self-serve,False,7675.74,1.865,1.0x to 2.0x
+SIMULATED,SIM-ADV-0448,Retail and Fashion,2025-05,Self-serve,True,19966.74,1.128,1.0x to 2.0x
+SIMULATED,SIM-ADV-0449,Restaurant and Cafe,2025-04,Self-serve,False,3646.7,0.582,Below 1.0x
+SIMULATED,SIM-ADV-0450,Clinic and Healthcare,2025-12,Guided setup,False,10259.57,1.363,1.0x to 2.0x
+SIMULATED,SIM-ADV-0451,Coaching and Education,2025-06,Self-serve,False,4958.1,1.986,1.0x to 2.0x
+SIMULATED,SIM-ADV-0452,Retail and Fashion,2025-06,Self-serve,False,7330.85,3.241,2.0x to 3.5x
+SIMULATED,SIM-ADV-0453,Salon and Beauty,2025-04,Guided setup,True,10490.12,1.891,1.0x to 2.0x
+SIMULATED,SIM-ADV-0454,Coaching and Education,2025-12,Guided setup,False,8905.02,0.944,Below 1.0x
+SIMULATED,SIM-ADV-0455,Restaurant and Cafe,2025-01,Guided setup,True,13279.14,2.006,2.0x to 3.5x
+SIMULATED,SIM-ADV-0456,Restaurant and Cafe,2025-05,Self-serve,False,25354.72,1.24,1.0x to 2.0x
+SIMULATED,SIM-ADV-0457,Restaurant and Cafe,2025-04,Guided setup,True,7040.82,4.364,Above 3.5x
+SIMULATED,SIM-ADV-0458,Clinic and Healthcare,2025-01,Self-serve,False,3848.25,1.09,1.0x to 2.0x
+SIMULATED,SIM-ADV-0459,Restaurant and Cafe,2025-01,Self-serve,False,25192.26,1.935,1.0x to 2.0x
+SIMULATED,SIM-ADV-0460,Salon and Beauty,2025-02,Self-serve,False,19298.93,1.28,1.0x to 2.0x
+SIMULATED,SIM-ADV-0461,Coaching and Education,2025-04,Self-serve,False,3067.77,1.149,1.0x to 2.0x
+SIMULATED,SIM-ADV-0462,Retail and Fashion,2025-02,Self-serve,False,13969.06,0.586,Below 1.0x
+SIMULATED,SIM-ADV-0463,Home Services,2025-01,Guided setup,False,19606.34,0.821,Below 1.0x
+SIMULATED,SIM-ADV-0464,Salon and Beauty,2025-03,Guided setup,True,13507.55,0.839,Below 1.0x
+SIMULATED,SIM-ADV-0465,Retail and Fashion,2025-11,Self-serve,True,18950.21,2.806,2.0x to 3.5x
+SIMULATED,SIM-ADV-0466,Salon and Beauty,2025-07,Self-serve,False,13679.66,1.179,1.0x to 2.0x
+SIMULATED,SIM-ADV-0467,Restaurant and Cafe,2025-05,Self-serve,False,15152.44,1.008,1.0x to 2.0x
+SIMULATED,SIM-ADV-0468,Coaching and Education,2025-06,Self-serve,False,7621.38,1.087,1.0x to 2.0x
+SIMULATED,SIM-ADV-0469,Clinic and Healthcare,2025-10,Guided setup,True,7964.43,7.388,Above 3.5x
+SIMULATED,SIM-ADV-0470,Home Services,2025-08,Guided setup,False,4501.74,0.951,Below 1.0x
+SIMULATED,SIM-ADV-0471,Restaurant and Cafe,2025-02,Guided setup,True,15640.12,0.63,Below 1.0x
+SIMULATED,SIM-ADV-0472,Restaurant and Cafe,2025-01,Self-serve,False,5532.23,1.253,1.0x to 2.0x
+SIMULATED,SIM-ADV-0473,Home Services,2025-11,Guided setup,True,15788.47,3.07,2.0x to 3.5x
+SIMULATED,SIM-ADV-0474,Restaurant and Cafe,2025-08,Self-serve,False,16362.28,0.526,Below 1.0x
+SIMULATED,SIM-ADV-0475,Restaurant and Cafe,2025-09,Guided setup,False,4284.09,1.586,1.0x to 2.0x
+SIMULATED,SIM-ADV-0476,Restaurant and Cafe,2025-03,Self-serve,False,9344.64,1.43,1.0x to 2.0x
+SIMULATED,SIM-ADV-0477,Coaching and Education,2025-02,Self-serve,True,20759.53,0.744,Below 1.0x
+SIMULATED,SIM-ADV-0478,Clinic and Healthcare,2025-04,Guided setup,True,13788.76,2.771,2.0x to 3.5x
+SIMULATED,SIM-ADV-0479,Restaurant and Cafe,2025-01,Self-serve,False,4317.09,0.853,Below 1.0x
+SIMULATED,SIM-ADV-0480,Restaurant and Cafe,2025-11,Guided setup,False,10972.9,1.569,1.0x to 2.0x
+SIMULATED,SIM-ADV-0481,Home Services,2025-04,Self-serve,False,6304.66,1.236,1.0x to 2.0x
+SIMULATED,SIM-ADV-0482,Coaching and Education,2025-11,Self-serve,False,7270.58,2.948,2.0x to 3.5x
+SIMULATED,SIM-ADV-0483,Retail and Fashion,2025-06,Guided setup,True,2618.73,2.045,2.0x to 3.5x
+SIMULATED,SIM-ADV-0484,Home Services,2025-03,Self-serve,False,12881.18,0.757,Below 1.0x
+SIMULATED,SIM-ADV-0485,Salon and Beauty,2025-01,Guided setup,True,21547.42,2.777,2.0x to 3.5x
+SIMULATED,SIM-ADV-0486,Salon and Beauty,2025-10,Guided setup,True,10658.13,2.278,2.0x to 3.5x
+SIMULATED,SIM-ADV-0487,Restaurant and Cafe,2025-03,Guided setup,False,9423.24,0.786,Below 1.0x
+SIMULATED,SIM-ADV-0488,Home Services,2025-10,Self-serve,False,32157.45,1.755,1.0x to 2.0x
+SIMULATED,SIM-ADV-0489,Clinic and Healthcare,2025-08,Self-serve,False,33305.39,1.725,1.0x to 2.0x
+SIMULATED,SIM-ADV-0490,Retail and Fashion,2025-02,Self-serve,False,8721.64,0.426,Below 1.0x
+SIMULATED,SIM-ADV-0491,Coaching and Education,2025-05,Self-serve,False,37976.77,0.511,Below 1.0x
+SIMULATED,SIM-ADV-0492,Restaurant and Cafe,2025-09,Self-serve,False,13134.63,0.528,Below 1.0x
+SIMULATED,SIM-ADV-0493,Salon and Beauty,2025-01,Self-serve,False,14273.41,4.464,Above 3.5x
+SIMULATED,SIM-ADV-0494,Home Services,2025-11,Guided setup,False,5809.58,7.35,Above 3.5x
+SIMULATED,SIM-ADV-0495,Home Services,2025-10,Guided setup,True,11800.11,2.379,2.0x to 3.5x
+SIMULATED,SIM-ADV-0496,Retail and Fashion,2025-01,Self-serve,True,4900.11,0.761,Below 1.0x
+SIMULATED,SIM-ADV-0497,Restaurant and Cafe,2025-07,Guided setup,False,19057.16,4.348,Above 3.5x
+SIMULATED,SIM-ADV-0498,Coaching and Education,2025-09,Guided setup,False,6176.94,7.235,Above 3.5x
+SIMULATED,SIM-ADV-0499,Retail and Fashion,2025-01,Self-serve,False,14291.63,1.245,1.0x to 2.0x
+SIMULATED,SIM-ADV-0500,Clinic and Healthcare,2025-01,Self-serve,False,5573.44,1.405,1.0x to 2.0x
+SIMULATED,SIM-ADV-0501,Home Services,2025-11,Guided setup,True,17501.52,6.314,Above 3.5x
+SIMULATED,SIM-ADV-0502,Restaurant and Cafe,2025-06,Self-serve,False,12007.04,2.111,2.0x to 3.5x
+SIMULATED,SIM-ADV-0503,Coaching and Education,2025-10,Guided setup,True,22889.45,4.314,Above 3.5x
+SIMULATED,SIM-ADV-0504,Restaurant and Cafe,2025-10,Self-serve,False,31484.57,4.594,Above 3.5x
+SIMULATED,SIM-ADV-0505,Retail and Fashion,2025-11,Guided setup,True,23546.95,4.402,Above 3.5x
+SIMULATED,SIM-ADV-0506,Restaurant and Cafe,2025-05,Guided setup,True,3968.05,3.598,Above 3.5x
+SIMULATED,SIM-ADV-0507,Retail and Fashion,2025-09,Guided setup,True,4287.92,0.645,Below 1.0x
+SIMULATED,SIM-ADV-0508,Coaching and Education,2025-11,Guided setup,True,3748.97,3.356,2.0x to 3.5x
+SIMULATED,SIM-ADV-0509,Home Services,2025-03,Self-serve,False,8130.43,1.435,1.0x to 2.0x
+SIMULATED,SIM-ADV-0510,Retail and Fashion,2025-10,Self-serve,False,28706.04,1.088,1.0x to 2.0x
+SIMULATED,SIM-ADV-0511,Home Services,2025-03,Guided setup,False,10322.98,1.41,1.0x to 2.0x
+SIMULATED,SIM-ADV-0512,Retail and Fashion,2025-02,Guided setup,True,20146.26,6.911,Above 3.5x
+SIMULATED,SIM-ADV-0513,Home Services,2025-11,Self-serve,False,11983.04,3.538,Above 3.5x
+SIMULATED,SIM-ADV-0514,Salon and Beauty,2025-02,Guided setup,False,16018.72,3.23,2.0x to 3.5x
+SIMULATED,SIM-ADV-0515,Salon and Beauty,2025-12,Self-serve,False,13047.69,1.916,1.0x to 2.0x
+SIMULATED,SIM-ADV-0516,Restaurant and Cafe,2025-06,Guided setup,True,13181.14,3.581,Above 3.5x
+SIMULATED,SIM-ADV-0517,Retail and Fashion,2025-08,Guided setup,True,17846.14,7.132,Above 3.5x
+SIMULATED,SIM-ADV-0518,Coaching and Education,2025-11,Self-serve,False,8079.43,1.557,1.0x to 2.0x
+SIMULATED,SIM-ADV-0519,Salon and Beauty,2025-08,Self-serve,False,7594.24,1.328,1.0x to 2.0x
+SIMULATED,SIM-ADV-0520,Salon and Beauty,2025-09,Self-serve,False,16544.11,1.587,1.0x to 2.0x
+SIMULATED,SIM-ADV-0521,Retail and Fashion,2025-07,Self-serve,False,44483.02,1.647,1.0x to 2.0x
+SIMULATED,SIM-ADV-0522,Retail and Fashion,2025-11,Guided setup,False,12654.28,2.828,2.0x to 3.5x
+SIMULATED,SIM-ADV-0523,Home Services,2025-06,Self-serve,False,12402.56,5.974,Above 3.5x
+SIMULATED,SIM-ADV-0524,Restaurant and Cafe,2025-04,Self-serve,True,15728.92,1.459,1.0x to 2.0x
+SIMULATED,SIM-ADV-0525,Retail and Fashion,2025-05,Guided setup,True,10398.33,1.598,1.0x to 2.0x
+SIMULATED,SIM-ADV-0526,Clinic and Healthcare,2025-02,Guided setup,False,15285.09,3.352,2.0x to 3.5x
+SIMULATED,SIM-ADV-0527,Coaching and Education,2025-02,Guided setup,False,25529.94,0.432,Below 1.0x
+SIMULATED,SIM-ADV-0528,Restaurant and Cafe,2025-11,Guided setup,False,2280.68,4.997,Above 3.5x
+SIMULATED,SIM-ADV-0529,Home Services,2025-06,Self-serve,False,16702.31,1.157,1.0x to 2.0x
+SIMULATED,SIM-ADV-0530,Retail and Fashion,2025-02,Guided setup,False,8303.29,2.319,2.0x to 3.5x
+SIMULATED,SIM-ADV-0531,Restaurant and Cafe,2025-05,Guided setup,True,17673.68,4.363,Above 3.5x
+SIMULATED,SIM-ADV-0532,Home Services,2025-12,Guided setup,True,17454.8,2.638,2.0x to 3.5x
+SIMULATED,SIM-ADV-0533,Restaurant and Cafe,2025-06,Guided setup,True,6825.12,4.004,Above 3.5x
+SIMULATED,SIM-ADV-0534,Clinic and Healthcare,2025-01,Guided setup,True,6637.06,2.604,2.0x to 3.5x
+SIMULATED,SIM-ADV-0535,Salon and Beauty,2025-03,Self-serve,False,19547.11,1.5,1.0x to 2.0x
+SIMULATED,SIM-ADV-0536,Coaching and Education,2025-04,Guided setup,False,6409.26,3.482,2.0x to 3.5x
+SIMULATED,SIM-ADV-0537,Retail and Fashion,2025-01,Guided setup,True,8443.04,2.806,2.0x to 3.5x
+SIMULATED,SIM-ADV-0538,Retail and Fashion,2025-09,Self-serve,True,31239.24,1.69,1.0x to 2.0x
+SIMULATED,SIM-ADV-0539,Salon and Beauty,2025-03,Guided setup,True,6553.52,4.148,Above 3.5x
+SIMULATED,SIM-ADV-0540,Retail and Fashion,2025-11,Self-serve,False,5658.0,0.992,Below 1.0x
+SIMULATED,SIM-ADV-0541,Retail and Fashion,2025-02,Guided setup,True,45906.7,1.075,1.0x to 2.0x
+SIMULATED,SIM-ADV-0542,Retail and Fashion,2025-08,Guided setup,False,4983.48,1.406,1.0x to 2.0x
+SIMULATED,SIM-ADV-0543,Home Services,2025-12,Self-serve,False,10373.21,2.263,2.0x to 3.5x
+SIMULATED,SIM-ADV-0544,Coaching and Education,2025-10,Guided setup,False,10779.26,2.264,2.0x to 3.5x
+SIMULATED,SIM-ADV-0545,Clinic and Healthcare,2025-01,Self-serve,False,6876.36,2.762,2.0x to 3.5x
+SIMULATED,SIM-ADV-0546,Clinic and Healthcare,2025-02,Guided setup,True,8881.77,0.922,Below 1.0x
+SIMULATED,SIM-ADV-0547,Clinic and Healthcare,2025-02,Guided setup,False,16762.66,0.934,Below 1.0x
+SIMULATED,SIM-ADV-0548,Salon and Beauty,2025-03,Self-serve,True,8986.63,2.766,2.0x to 3.5x
+SIMULATED,SIM-ADV-0549,Restaurant and Cafe,2025-12,Self-serve,False,7869.6,1.37,1.0x to 2.0x
+SIMULATED,SIM-ADV-0550,Salon and Beauty,2025-07,Self-serve,False,13445.66,2.893,2.0x to 3.5x
+SIMULATED,SIM-ADV-0551,Clinic and Healthcare,2025-02,Self-serve,False,12432.35,1.865,1.0x to 2.0x
+SIMULATED,SIM-ADV-0552,Salon and Beauty,2025-05,Self-serve,False,49660.44,0.978,Below 1.0x
+SIMULATED,SIM-ADV-0553,Restaurant and Cafe,2025-02,Self-serve,False,8355.82,1.455,1.0x to 2.0x
+SIMULATED,SIM-ADV-0554,Retail and Fashion,2025-07,Self-serve,False,7489.41,0.615,Below 1.0x
+SIMULATED,SIM-ADV-0555,Clinic and Healthcare,2025-08,Self-serve,False,7574.17,1.109,1.0x to 2.0x
+SIMULATED,SIM-ADV-0556,Restaurant and Cafe,2025-06,Guided setup,True,6904.49,6.493,Above 3.5x
+SIMULATED,SIM-ADV-0557,Clinic and Healthcare,2025-09,Guided setup,True,3673.46,0.777,Below 1.0x
+SIMULATED,SIM-ADV-0558,Coaching and Education,2025-01,Guided setup,True,4516.16,1.398,1.0x to 2.0x
+SIMULATED,SIM-ADV-0559,Coaching and Education,2025-06,Self-serve,False,29751.27,1.81,1.0x to 2.0x
+SIMULATED,SIM-ADV-0560,Retail and Fashion,2025-07,Guided setup,True,13973.58,1.842,1.0x to 2.0x
+SIMULATED,SIM-ADV-0561,Coaching and Education,2025-01,Self-serve,False,12670.7,0.698,Below 1.0x
+SIMULATED,SIM-ADV-0562,Salon and Beauty,2025-07,Guided setup,True,27945.9,1.075,1.0x to 2.0x
+SIMULATED,SIM-ADV-0563,Restaurant and Cafe,2025-01,Guided setup,True,5175.02,1.401,1.0x to 2.0x
+SIMULATED,SIM-ADV-0564,Coaching and Education,2025-12,Guided setup,True,16328.58,1.244,1.0x to 2.0x
+SIMULATED,SIM-ADV-0565,Home Services,2025-08,Guided setup,True,9480.64,5.007,Above 3.5x
+SIMULATED,SIM-ADV-0566,Clinic and Healthcare,2025-07,Guided setup,True,13918.08,3.114,2.0x to 3.5x
+SIMULATED,SIM-ADV-0567,Retail and Fashion,2025-01,Guided setup,True,9876.45,3.864,Above 3.5x
+SIMULATED,SIM-ADV-0568,Home Services,2025-02,Self-serve,True,28564.6,1.183,1.0x to 2.0x
+SIMULATED,SIM-ADV-0569,Restaurant and Cafe,2025-12,Guided setup,False,23939.14,1.131,1.0x to 2.0x
+SIMULATED,SIM-ADV-0570,Retail and Fashion,2025-12,Guided setup,True,17357.24,2.171,2.0x to 3.5x
+SIMULATED,SIM-ADV-0571,Salon and Beauty,2025-08,Self-serve,False,8256.51,1.269,1.0x to 2.0x
+SIMULATED,SIM-ADV-0572,Home Services,2025-06,Self-serve,False,16699.3,1.247,1.0x to 2.0x
+SIMULATED,SIM-ADV-0573,Restaurant and Cafe,2025-08,Guided setup,False,21972.86,4.02,Above 3.5x
+SIMULATED,SIM-ADV-0574,Restaurant and Cafe,2025-11,Guided setup,True,5150.57,4.18,Above 3.5x
+SIMULATED,SIM-ADV-0575,Coaching and Education,2025-04,Self-serve,False,8239.31,0.824,Below 1.0x
+SIMULATED,SIM-ADV-0576,Salon and Beauty,2025-08,Guided setup,True,7620.97,5.071,Above 3.5x
+SIMULATED,SIM-ADV-0577,Restaurant and Cafe,2025-04,Self-serve,False,10031.13,6.284,Above 3.5x
+SIMULATED,SIM-ADV-0578,Coaching and Education,2025-05,Guided setup,True,9934.25,2.663,2.0x to 3.5x
+SIMULATED,SIM-ADV-0579,Retail and Fashion,2025-10,Self-serve,False,14475.69,4.154,Above 3.5x
+SIMULATED,SIM-ADV-0580,Salon and Beauty,2025-06,Guided setup,True,9630.89,1.538,1.0x to 2.0x
+SIMULATED,SIM-ADV-0581,Coaching and Education,2025-05,Self-serve,True,19849.66,1.179,1.0x to 2.0x
+SIMULATED,SIM-ADV-0582,Restaurant and Cafe,2025-05,Self-serve,False,15113.85,1.641,1.0x to 2.0x
+SIMULATED,SIM-ADV-0583,Coaching and Education,2025-10,Self-serve,True,10451.34,0.905,Below 1.0x
+SIMULATED,SIM-ADV-0584,Coaching and Education,2025-03,Guided setup,True,9413.71,2.563,2.0x to 3.5x
+SIMULATED,SIM-ADV-0585,Restaurant and Cafe,2025-10,Self-serve,False,9899.64,2.489,2.0x to 3.5x
+SIMULATED,SIM-ADV-0586,Retail and Fashion,2025-06,Guided setup,True,1998.97,4.039,Above 3.5x
+SIMULATED,SIM-ADV-0587,Clinic and Healthcare,2025-06,Self-serve,False,8159.28,1.575,1.0x to 2.0x
+SIMULATED,SIM-ADV-0588,Clinic and Healthcare,2025-05,Guided setup,True,12357.31,4.028,Above 3.5x
+SIMULATED,SIM-ADV-0589,Retail and Fashion,2025-11,Self-serve,False,22642.66,2.79,2.0x to 3.5x
+SIMULATED,SIM-ADV-0590,Coaching and Education,2025-08,Self-serve,False,15819.96,0.915,Below 1.0x
+SIMULATED,SIM-ADV-0591,Clinic and Healthcare,2025-03,Self-serve,False,15528.4,0.794,Below 1.0x
+SIMULATED,SIM-ADV-0592,Home Services,2025-09,Guided setup,False,18446.34,1.467,1.0x to 2.0x
+SIMULATED,SIM-ADV-0593,Salon and Beauty,2025-06,Guided setup,True,20457.8,1.325,1.0x to 2.0x
+SIMULATED,SIM-ADV-0594,Salon and Beauty,2025-12,Guided setup,False,9960.38,1.665,1.0x to 2.0x
+SIMULATED,SIM-ADV-0595,Restaurant and Cafe,2025-01,Self-serve,False,14655.57,4.056,Above 3.5x
+SIMULATED,SIM-ADV-0596,Clinic and Healthcare,2025-03,Guided setup,False,7888.03,1.228,1.0x to 2.0x
+SIMULATED,SIM-ADV-0597,Clinic and Healthcare,2025-03,Self-serve,False,10864.65,0.922,Below 1.0x
+SIMULATED,SIM-ADV-0598,Restaurant and Cafe,2025-06,Self-serve,False,20780.26,0.602,Below 1.0x
+SIMULATED,SIM-ADV-0599,Restaurant and Cafe,2025-09,Guided setup,False,50945.31,3.712,Above 3.5x
+SIMULATED,SIM-ADV-0600,Retail and Fashion,2025-08,Guided setup,False,10251.62,1.88,1.0x to 2.0x
+SIMULATED,SIM-ADV-0601,Retail and Fashion,2025-12,Guided setup,False,13741.63,1.042,1.0x to 2.0x
+SIMULATED,SIM-ADV-0602,Salon and Beauty,2025-06,Guided setup,True,13647.14,2.694,2.0x to 3.5x
+SIMULATED,SIM-ADV-0603,Salon and Beauty,2025-11,Self-serve,False,10787.18,2.613,2.0x to 3.5x
+SIMULATED,SIM-ADV-0604,Home Services,2025-12,Guided setup,True,6899.11,5.953,Above 3.5x
+SIMULATED,SIM-ADV-0605,Clinic and Healthcare,2025-09,Guided setup,False,31886.17,2.915,2.0x to 3.5x
+SIMULATED,SIM-ADV-0606,Coaching and Education,2025-12,Guided setup,False,6341.85,2.814,2.0x to 3.5x
+SIMULATED,SIM-ADV-0607,Restaurant and Cafe,2025-11,Self-serve,False,8948.6,2.491,2.0x to 3.5x
+SIMULATED,SIM-ADV-0608,Home Services,2025-06,Guided setup,True,25932.71,2.828,2.0x to 3.5x
+SIMULATED,SIM-ADV-0609,Home Services,2025-11,Guided setup,False,16335.13,0.83,Below 1.0x
+SIMULATED,SIM-ADV-0610,Home Services,2025-04,Self-serve,False,8808.23,1.424,1.0x to 2.0x
+SIMULATED,SIM-ADV-0611,Retail and Fashion,2025-11,Guided setup,False,15171.69,1.691,1.0x to 2.0x
+SIMULATED,SIM-ADV-0612,Salon and Beauty,2025-12,Guided setup,False,12232.79,1.389,1.0x to 2.0x
+SIMULATED,SIM-ADV-0613,Clinic and Healthcare,2025-09,Self-serve,True,8735.5,1.975,1.0x to 2.0x
+SIMULATED,SIM-ADV-0614,Salon and Beauty,2025-06,Guided setup,True,4505.46,1.446,1.0x to 2.0x
+SIMULATED,SIM-ADV-0615,Restaurant and Cafe,2025-08,Self-serve,False,6608.76,0.888,Below 1.0x
+SIMULATED,SIM-ADV-0616,Coaching and Education,2025-07,Guided setup,True,15767.73,0.603,Below 1.0x
+SIMULATED,SIM-ADV-0617,Salon and Beauty,2025-10,Guided setup,True,5375.49,2.307,2.0x to 3.5x
+SIMULATED,SIM-ADV-0618,Retail and Fashion,2025-12,Guided setup,False,8417.28,1.262,1.0x to 2.0x
+SIMULATED,SIM-ADV-0619,Restaurant and Cafe,2025-02,Self-serve,True,10626.79,1.222,1.0x to 2.0x
+SIMULATED,SIM-ADV-0620,Home Services,2025-07,Guided setup,True,4376.04,2.759,2.0x to 3.5x
+SIMULATED,SIM-ADV-0621,Salon and Beauty,2025-08,Self-serve,False,20115.81,0.473,Below 1.0x
+SIMULATED,SIM-ADV-0622,Salon and Beauty,2025-08,Self-serve,False,24586.88,0.903,Below 1.0x
+SIMULATED,SIM-ADV-0623,Retail and Fashion,2025-07,Guided setup,False,18145.47,6.108,Above 3.5x
+SIMULATED,SIM-ADV-0624,Restaurant and Cafe,2025-02,Self-serve,False,20230.36,1.358,1.0x to 2.0x
+SIMULATED,SIM-ADV-0625,Retail and Fashion,2025-07,Guided setup,True,14012.18,3.158,2.0x to 3.5x
+SIMULATED,SIM-ADV-0626,Coaching and Education,2025-11,Self-serve,False,16566.98,3.861,Above 3.5x
+SIMULATED,SIM-ADV-0627,Clinic and Healthcare,2025-04,Guided setup,True,11398.17,0.637,Below 1.0x
+SIMULATED,SIM-ADV-0628,Home Services,2025-02,Guided setup,True,2795.2,2.578,2.0x to 3.5x
+SIMULATED,SIM-ADV-0629,Salon and Beauty,2025-12,Self-serve,False,12933.52,1.332,1.0x to 2.0x
+SIMULATED,SIM-ADV-0630,Salon and Beauty,2025-10,Self-serve,False,6431.1,1.19,1.0x to 2.0x
+SIMULATED,SIM-ADV-0631,Restaurant and Cafe,2025-01,Guided setup,False,2948.89,2.592,2.0x to 3.5x
+SIMULATED,SIM-ADV-0632,Salon and Beauty,2025-10,Self-serve,False,15110.98,1.199,1.0x to 2.0x
+SIMULATED,SIM-ADV-0633,Restaurant and Cafe,2025-07,Guided setup,True,11811.61,1.679,1.0x to 2.0x
+SIMULATED,SIM-ADV-0634,Coaching and Education,2025-06,Self-serve,False,14731.66,2.089,2.0x to 3.5x
+SIMULATED,SIM-ADV-0635,Restaurant and Cafe,2025-09,Self-serve,False,12424.52,1.481,1.0x to 2.0x
+SIMULATED,SIM-ADV-0636,Home Services,2025-07,Guided setup,True,20735.21,3.117,2.0x to 3.5x
+SIMULATED,SIM-ADV-0637,Coaching and Education,2025-07,Self-serve,False,10953.3,2.805,2.0x to 3.5x
+SIMULATED,SIM-ADV-0638,Retail and Fashion,2025-06,Guided setup,False,20918.3,2.523,2.0x to 3.5x
+SIMULATED,SIM-ADV-0639,Coaching and Education,2025-01,Guided setup,False,12975.66,3.298,2.0x to 3.5x
+SIMULATED,SIM-ADV-0640,Retail and Fashion,2025-12,Self-serve,True,11835.63,1.721,1.0x to 2.0x
+SIMULATED,SIM-ADV-0641,Retail and Fashion,2025-10,Self-serve,False,18579.33,4.183,Above 3.5x
+SIMULATED,SIM-ADV-0642,Restaurant and Cafe,2025-03,Self-serve,False,34990.9,1.02,1.0x to 2.0x
+SIMULATED,SIM-ADV-0643,Clinic and Healthcare,2025-09,Self-serve,False,20325.48,1.104,1.0x to 2.0x
+SIMULATED,SIM-ADV-0644,Restaurant and Cafe,2025-09,Guided setup,False,7743.16,3.22,2.0x to 3.5x
+SIMULATED,SIM-ADV-0645,Restaurant and Cafe,2025-08,Guided setup,False,45241.23,1.971,1.0x to 2.0x
+SIMULATED,SIM-ADV-0646,Clinic and Healthcare,2025-06,Self-serve,False,7084.64,1.792,1.0x to 2.0x
+SIMULATED,SIM-ADV-0647,Restaurant and Cafe,2025-08,Guided setup,True,10117.88,4.293,Above 3.5x
+SIMULATED,SIM-ADV-0648,Home Services,2025-01,Self-serve,True,7526.79,4.697,Above 3.5x
+SIMULATED,SIM-ADV-0649,Clinic and Healthcare,2025-05,Self-serve,False,55373.95,4.735,Above 3.5x
+SIMULATED,SIM-ADV-0650,Restaurant and Cafe,2025-03,Guided setup,True,8826.48,2.203,2.0x to 3.5x
+SIMULATED,SIM-ADV-0651,Salon and Beauty,2025-04,Guided setup,False,9841.85,0.77,Below 1.0x
+SIMULATED,SIM-ADV-0652,Retail and Fashion,2025-02,Self-serve,True,38439.69,4.626,Above 3.5x
+SIMULATED,SIM-ADV-0653,Coaching and Education,2025-10,Self-serve,False,11162.12,0.581,Below 1.0x
+SIMULATED,SIM-ADV-0654,Retail and Fashion,2025-09,Guided setup,True,25469.41,4.271,Above 3.5x
+SIMULATED,SIM-ADV-0655,Clinic and Healthcare,2025-01,Self-serve,False,13429.9,1.373,1.0x to 2.0x
+SIMULATED,SIM-ADV-0656,Home Services,2025-06,Self-serve,False,4757.19,0.285,Below 1.0x
+SIMULATED,SIM-ADV-0657,Restaurant and Cafe,2025-10,Self-serve,True,13074.8,9.113,Above 3.5x
+SIMULATED,SIM-ADV-0658,Coaching and Education,2025-06,Guided setup,False,8393.7,1.334,1.0x to 2.0x
+SIMULATED,SIM-ADV-0659,Salon and Beauty,2025-03,Self-serve,False,20002.95,0.533,Below 1.0x
+SIMULATED,SIM-ADV-0660,Coaching and Education,2025-11,Self-serve,True,8008.01,0.35,Below 1.0x
+SIMULATED,SIM-ADV-0661,Home Services,2025-05,Guided setup,False,7896.85,3.079,2.0x to 3.5x
+SIMULATED,SIM-ADV-0662,Retail and Fashion,2025-02,Guided setup,True,11481.94,5.222,Above 3.5x
+SIMULATED,SIM-ADV-0663,Salon and Beauty,2025-09,Guided setup,False,30630.12,2.085,2.0x to 3.5x
+SIMULATED,SIM-ADV-0664,Coaching and Education,2025-06,Self-serve,True,9488.58,1.886,1.0x to 2.0x
+SIMULATED,SIM-ADV-0665,Home Services,2025-04,Self-serve,False,35358.71,1.778,1.0x to 2.0x
+SIMULATED,SIM-ADV-0666,Home Services,2025-11,Self-serve,False,15102.08,3.18,2.0x to 3.5x
+SIMULATED,SIM-ADV-0667,Restaurant and Cafe,2025-02,Self-serve,False,18840.72,1.123,1.0x to 2.0x
+SIMULATED,SIM-ADV-0668,Salon and Beauty,2025-04,Self-serve,False,16745.3,1.6,1.0x to 2.0x
+SIMULATED,SIM-ADV-0669,Home Services,2025-06,Guided setup,True,34495.87,1.412,1.0x to 2.0x
+SIMULATED,SIM-ADV-0670,Restaurant and Cafe,2025-08,Guided setup,False,18943.39,3.448,2.0x to 3.5x
+SIMULATED,SIM-ADV-0671,Coaching and Education,2025-09,Guided setup,False,22453.21,1.655,1.0x to 2.0x
+SIMULATED,SIM-ADV-0672,Salon and Beauty,2025-04,Guided setup,False,13179.17,2.936,2.0x to 3.5x
+SIMULATED,SIM-ADV-0673,Coaching and Education,2025-03,Self-serve,False,7673.14,0.388,Below 1.0x
+SIMULATED,SIM-ADV-0674,Home Services,2025-12,Self-serve,False,18272.74,1.589,1.0x to 2.0x
+SIMULATED,SIM-ADV-0675,Home Services,2025-05,Self-serve,True,19208.77,1.119,1.0x to 2.0x
+SIMULATED,SIM-ADV-0676,Restaurant and Cafe,2025-02,Self-serve,False,9022.13,3.692,Above 3.5x
+SIMULATED,SIM-ADV-0677,Coaching and Education,2025-11,Self-serve,False,16894.01,1.53,1.0x to 2.0x
+SIMULATED,SIM-ADV-0678,Retail and Fashion,2025-08,Guided setup,True,11518.4,4.704,Above 3.5x
+SIMULATED,SIM-ADV-0679,Salon and Beauty,2025-08,Guided setup,False,22450.86,0.28,Below 1.0x
+SIMULATED,SIM-ADV-0680,Home Services,2025-04,Guided setup,True,5659.22,1.375,1.0x to 2.0x
+SIMULATED,SIM-ADV-0681,Clinic and Healthcare,2025-09,Guided setup,True,50869.07,1.347,1.0x to 2.0x
+SIMULATED,SIM-ADV-0682,Restaurant and Cafe,2025-11,Self-serve,True,5790.01,3.204,2.0x to 3.5x
+SIMULATED,SIM-ADV-0683,Home Services,2025-02,Guided setup,True,9399.1,1.684,1.0x to 2.0x
+SIMULATED,SIM-ADV-0684,Retail and Fashion,2025-08,Guided setup,True,8829.39,2.767,2.0x to 3.5x
+SIMULATED,SIM-ADV-0685,Salon and Beauty,2025-05,Self-serve,True,7279.4,3.753,Above 3.5x
+SIMULATED,SIM-ADV-0686,Restaurant and Cafe,2025-06,Guided setup,False,6461.08,2.308,2.0x to 3.5x
+SIMULATED,SIM-ADV-0687,Home Services,2025-05,Self-serve,False,10351.36,1.139,1.0x to 2.0x
+SIMULATED,SIM-ADV-0688,Retail and Fashion,2025-12,Self-serve,False,4247.3,0.796,Below 1.0x
+SIMULATED,SIM-ADV-0689,Restaurant and Cafe,2025-06,Self-serve,False,8108.74,1.48,1.0x to 2.0x
+SIMULATED,SIM-ADV-0690,Home Services,2025-09,Self-serve,True,13097.98,3.996,Above 3.5x
+SIMULATED,SIM-ADV-0691,Retail and Fashion,2025-03,Self-serve,True,15836.35,10.059,Above 3.5x
+SIMULATED,SIM-ADV-0692,Salon and Beauty,2025-03,Self-serve,False,2518.11,0.675,Below 1.0x
+SIMULATED,SIM-ADV-0693,Home Services,2025-04,Guided setup,False,21840.0,1.695,1.0x to 2.0x
+SIMULATED,SIM-ADV-0694,Clinic and Healthcare,2025-02,Guided setup,True,32648.54,6.33,Above 3.5x
+SIMULATED,SIM-ADV-0695,Retail and Fashion,2025-06,Guided setup,False,10654.05,12.257,Above 3.5x
+SIMULATED,SIM-ADV-0696,Coaching and Education,2025-09,Guided setup,True,5361.15,2.962,2.0x to 3.5x
+SIMULATED,SIM-ADV-0697,Retail and Fashion,2025-04,Guided setup,True,9043.94,2.144,2.0x to 3.5x
+SIMULATED,SIM-ADV-0698,Retail and Fashion,2025-04,Self-serve,True,6743.53,1.239,1.0x to 2.0x
+SIMULATED,SIM-ADV-0699,Restaurant and Cafe,2025-06,Guided setup,False,5731.98,0.958,Below 1.0x
+SIMULATED,SIM-ADV-0700,Salon and Beauty,2025-08,Guided setup,False,6413.73,4.961,Above 3.5x
+SIMULATED,SIM-ADV-0701,Clinic and Healthcare,2025-03,Self-serve,False,30456.21,2.563,2.0x to 3.5x
+SIMULATED,SIM-ADV-0702,Home Services,2025-03,Self-serve,True,27034.46,1.634,1.0x to 2.0x
+SIMULATED,SIM-ADV-0703,Coaching and Education,2025-07,Self-serve,False,18500.67,1.544,1.0x to 2.0x
+SIMULATED,SIM-ADV-0704,Restaurant and Cafe,2025-07,Guided setup,True,18387.43,1.73,1.0x to 2.0x
+SIMULATED,SIM-ADV-0705,Restaurant and Cafe,2025-08,Self-serve,False,22454.71,1.195,1.0x to 2.0x
+SIMULATED,SIM-ADV-0706,Home Services,2025-11,Guided setup,False,12891.64,1.596,1.0x to 2.0x
+SIMULATED,SIM-ADV-0707,Clinic and Healthcare,2025-03,Guided setup,True,9520.73,1.227,1.0x to 2.0x
+SIMULATED,SIM-ADV-0708,Salon and Beauty,2025-01,Guided setup,True,10134.74,4.002,Above 3.5x
+SIMULATED,SIM-ADV-0709,Salon and Beauty,2025-08,Self-serve,True,9021.27,2.52,2.0x to 3.5x
+SIMULATED,SIM-ADV-0710,Home Services,2025-05,Self-serve,False,6319.02,2.349,2.0x to 3.5x
+SIMULATED,SIM-ADV-0711,Restaurant and Cafe,2025-02,Self-serve,False,29319.73,1.577,1.0x to 2.0x
+SIMULATED,SIM-ADV-0712,Coaching and Education,2025-10,Guided setup,False,45486.58,2.299,2.0x to 3.5x
+SIMULATED,SIM-ADV-0713,Restaurant and Cafe,2025-06,Guided setup,True,13584.13,6.689,Above 3.5x
+SIMULATED,SIM-ADV-0714,Coaching and Education,2025-08,Self-serve,False,5982.31,0.616,Below 1.0x
+SIMULATED,SIM-ADV-0715,Coaching and Education,2025-05,Self-serve,False,13178.57,1.577,1.0x to 2.0x
+SIMULATED,SIM-ADV-0716,Retail and Fashion,2025-04,Self-serve,True,12545.29,1.532,1.0x to 2.0x
+SIMULATED,SIM-ADV-0717,Clinic and Healthcare,2025-09,Guided setup,False,12419.92,3.591,Above 3.5x
+SIMULATED,SIM-ADV-0718,Retail and Fashion,2025-03,Guided setup,False,16604.51,0.746,Below 1.0x
+SIMULATED,SIM-ADV-0719,Clinic and Healthcare,2025-04,Self-serve,False,14658.5,1.911,1.0x to 2.0x
+SIMULATED,SIM-ADV-0720,Restaurant and Cafe,2025-01,Guided setup,False,41910.03,0.831,Below 1.0x
+SIMULATED,SIM-ADV-0721,Home Services,2025-08,Guided setup,True,8081.09,1.171,1.0x to 2.0x
+SIMULATED,SIM-ADV-0722,Retail and Fashion,2025-08,Self-serve,True,10716.78,2.36,2.0x to 3.5x
+SIMULATED,SIM-ADV-0723,Retail and Fashion,2025-07,Self-serve,False,9393.09,0.52,Below 1.0x
+SIMULATED,SIM-ADV-0724,Coaching and Education,2025-05,Guided setup,False,15787.91,2.443,2.0x to 3.5x
+SIMULATED,SIM-ADV-0725,Restaurant and Cafe,2025-07,Self-serve,False,7893.67,1.388,1.0x to 2.0x
+SIMULATED,SIM-ADV-0726,Coaching and Education,2025-11,Guided setup,False,19024.01,1.956,1.0x to 2.0x
+SIMULATED,SIM-ADV-0727,Restaurant and Cafe,2025-03,Self-serve,True,3992.36,5.228,Above 3.5x
+SIMULATED,SIM-ADV-0728,Salon and Beauty,2025-01,Guided setup,True,12774.3,1.904,1.0x to 2.0x
+SIMULATED,SIM-ADV-0729,Coaching and Education,2025-12,Guided setup,True,17742.12,5.572,Above 3.5x
+SIMULATED,SIM-ADV-0730,Retail and Fashion,2025-06,Self-serve,False,24528.48,0.709,Below 1.0x
+SIMULATED,SIM-ADV-0731,Restaurant and Cafe,2025-03,Guided setup,False,5291.2,1.801,1.0x to 2.0x
+SIMULATED,SIM-ADV-0732,Retail and Fashion,2025-05,Self-serve,True,8176.92,1.344,1.0x to 2.0x
+SIMULATED,SIM-ADV-0733,Salon and Beauty,2025-05,Self-serve,False,7728.82,1.458,1.0x to 2.0x
+SIMULATED,SIM-ADV-0734,Restaurant and Cafe,2025-08,Guided setup,True,8958.06,2.542,2.0x to 3.5x
+SIMULATED,SIM-ADV-0735,Clinic and Healthcare,2025-07,Guided setup,True,28846.53,2.415,2.0x to 3.5x
+SIMULATED,SIM-ADV-0736,Restaurant and Cafe,2025-09,Self-serve,False,12328.54,1.553,1.0x to 2.0x
+SIMULATED,SIM-ADV-0737,Clinic and Healthcare,2025-12,Self-serve,False,7493.68,3.345,2.0x to 3.5x
+SIMULATED,SIM-ADV-0738,Coaching and Education,2025-03,Self-serve,True,12957.51,0.869,Below 1.0x
+SIMULATED,SIM-ADV-0739,Coaching and Education,2025-06,Guided setup,True,10354.12,2.833,2.0x to 3.5x
+SIMULATED,SIM-ADV-0740,Home Services,2025-08,Self-serve,False,10364.17,0.876,Below 1.0x
+SIMULATED,SIM-ADV-0741,Clinic and Healthcare,2025-11,Self-serve,True,19913.76,2.388,2.0x to 3.5x
+SIMULATED,SIM-ADV-0742,Home Services,2025-10,Self-serve,False,12481.04,0.852,Below 1.0x
+SIMULATED,SIM-ADV-0743,Restaurant and Cafe,2025-04,Guided setup,True,7432.83,5.049,Above 3.5x
+SIMULATED,SIM-ADV-0744,Home Services,2025-11,Guided setup,True,24384.01,0.913,Below 1.0x
+SIMULATED,SIM-ADV-0745,Salon and Beauty,2025-04,Guided setup,False,15113.92,5.097,Above 3.5x
+SIMULATED,SIM-ADV-0746,Coaching and Education,2025-11,Guided setup,False,9197.61,0.775,Below 1.0x
+SIMULATED,SIM-ADV-0747,Restaurant and Cafe,2025-03,Self-serve,False,23243.62,0.884,Below 1.0x
+SIMULATED,SIM-ADV-0748,Salon and Beauty,2025-08,Guided setup,False,5268.44,0.953,Below 1.0x
+SIMULATED,SIM-ADV-0749,Restaurant and Cafe,2025-10,Guided setup,True,26666.91,3.459,2.0x to 3.5x
+SIMULATED,SIM-ADV-0750,Clinic and Healthcare,2025-02,Self-serve,True,8032.13,2.05,2.0x to 3.5x
+SIMULATED,SIM-ADV-0751,Coaching and Education,2025-01,Guided setup,False,74780.98,2.923,2.0x to 3.5x
+SIMULATED,SIM-ADV-0752,Home Services,2025-11,Self-serve,False,8083.48,1.925,1.0x to 2.0x
+SIMULATED,SIM-ADV-0753,Home Services,2025-04,Guided setup,True,15099.69,4.996,Above 3.5x
+SIMULATED,SIM-ADV-0754,Retail and Fashion,2025-08,Guided setup,False,23594.77,5.792,Above 3.5x
+SIMULATED,SIM-ADV-0755,Retail and Fashion,2025-11,Self-serve,False,13361.4,0.817,Below 1.0x
+SIMULATED,SIM-ADV-0756,Coaching and Education,2025-07,Guided setup,False,19245.39,5.752,Above 3.5x
+SIMULATED,SIM-ADV-0757,Coaching and Education,2025-04,Self-serve,False,12994.21,1.017,1.0x to 2.0x
+SIMULATED,SIM-ADV-0758,Retail and Fashion,2025-03,Self-serve,False,6872.75,0.595,Below 1.0x
+SIMULATED,SIM-ADV-0759,Salon and Beauty,2025-06,Self-serve,False,7074.27,0.905,Below 1.0x
+SIMULATED,SIM-ADV-0760,Retail and Fashion,2025-07,Self-serve,False,21482.9,1.951,1.0x to 2.0x
+SIMULATED,SIM-ADV-0761,Retail and Fashion,2025-07,Guided setup,False,6529.78,3.548,Above 3.5x
+SIMULATED,SIM-ADV-0762,Salon and Beauty,2025-07,Self-serve,False,7299.5,2.424,2.0x to 3.5x
+SIMULATED,SIM-ADV-0763,Home Services,2025-08,Self-serve,False,2720.26,0.464,Below 1.0x
+SIMULATED,SIM-ADV-0764,Retail and Fashion,2025-07,Self-serve,False,8800.37,0.663,Below 1.0x
+SIMULATED,SIM-ADV-0765,Retail and Fashion,2025-01,Self-serve,False,14311.86,0.838,Below 1.0x
+SIMULATED,SIM-ADV-0766,Retail and Fashion,2025-03,Guided setup,False,13648.8,2.137,2.0x to 3.5x
+SIMULATED,SIM-ADV-0767,Retail and Fashion,2025-07,Guided setup,False,22913.78,3.771,Above 3.5x
+SIMULATED,SIM-ADV-0768,Salon and Beauty,2025-03,Self-serve,False,16326.02,0.623,Below 1.0x
+SIMULATED,SIM-ADV-0769,Restaurant and Cafe,2025-02,Self-serve,False,9477.73,2.192,2.0x to 3.5x
+SIMULATED,SIM-ADV-0770,Clinic and Healthcare,2025-05,Guided setup,False,7649.18,1.177,1.0x to 2.0x
+SIMULATED,SIM-ADV-0771,Restaurant and Cafe,2025-11,Self-serve,False,8834.68,1.51,1.0x to 2.0x
+SIMULATED,SIM-ADV-0772,Salon and Beauty,2025-05,Self-serve,False,18553.36,2.391,2.0x to 3.5x
+SIMULATED,SIM-ADV-0773,Coaching and Education,2025-01,Self-serve,False,13305.61,5.946,Above 3.5x
+SIMULATED,SIM-ADV-0774,Home Services,2025-10,Self-serve,False,4074.98,0.468,Below 1.0x
+SIMULATED,SIM-ADV-0775,Retail and Fashion,2025-11,Self-serve,False,45530.04,1.051,1.0x to 2.0x
+SIMULATED,SIM-ADV-0776,Home Services,2025-03,Self-serve,False,19508.23,1.052,1.0x to 2.0x
+SIMULATED,SIM-ADV-0777,Retail and Fashion,2025-01,Guided setup,False,25372.5,1.959,1.0x to 2.0x
+SIMULATED,SIM-ADV-0778,Retail and Fashion,2025-10,Guided setup,False,6537.14,0.933,Below 1.0x
+SIMULATED,SIM-ADV-0779,Restaurant and Cafe,2025-04,Guided setup,True,16164.91,1.191,1.0x to 2.0x
+SIMULATED,SIM-ADV-0780,Retail and Fashion,2025-06,Self-serve,False,19480.39,1.811,1.0x to 2.0x
+SIMULATED,SIM-ADV-0781,Salon and Beauty,2025-05,Self-serve,False,8694.86,1.335,1.0x to 2.0x
+SIMULATED,SIM-ADV-0782,Restaurant and Cafe,2025-02,Self-serve,False,8313.01,1.987,1.0x to 2.0x
+SIMULATED,SIM-ADV-0783,Home Services,2025-04,Guided setup,True,8273.21,6.064,Above 3.5x
+SIMULATED,SIM-ADV-0784,Retail and Fashion,2025-09,Guided setup,False,15235.78,1.521,1.0x to 2.0x
+SIMULATED,SIM-ADV-0785,Clinic and Healthcare,2025-12,Guided setup,True,12470.37,2.835,2.0x to 3.5x
+SIMULATED,SIM-ADV-0786,Salon and Beauty,2025-10,Guided setup,True,5775.69,3.799,Above 3.5x
+SIMULATED,SIM-ADV-0787,Coaching and Education,2025-05,Self-serve,False,5365.58,0.36,Below 1.0x
+SIMULATED,SIM-ADV-0788,Clinic and Healthcare,2025-12,Self-serve,False,4077.45,2.68,2.0x to 3.5x
+SIMULATED,SIM-ADV-0789,Retail and Fashion,2025-10,Self-serve,False,33948.16,1.224,1.0x to 2.0x
+SIMULATED,SIM-ADV-0790,Home Services,2025-12,Self-serve,False,17921.34,2.354,2.0x to 3.5x
+SIMULATED,SIM-ADV-0791,Salon and Beauty,2025-09,Self-serve,True,5078.78,6.292,Above 3.5x
+SIMULATED,SIM-ADV-0792,Home Services,2025-03,Guided setup,False,7351.15,1.568,1.0x to 2.0x
+SIMULATED,SIM-ADV-0793,Coaching and Education,2025-08,Self-serve,True,17018.95,0.578,Below 1.0x
+SIMULATED,SIM-ADV-0794,Retail and Fashion,2025-01,Guided setup,True,63959.74,2.287,2.0x to 3.5x
+SIMULATED,SIM-ADV-0795,Restaurant and Cafe,2025-06,Self-serve,False,8556.35,2.88,2.0x to 3.5x
+SIMULATED,SIM-ADV-0796,Home Services,2025-06,Self-serve,True,5519.73,0.977,Below 1.0x
+SIMULATED,SIM-ADV-0797,Salon and Beauty,2025-08,Guided setup,False,7351.87,1.505,1.0x to 2.0x
+SIMULATED,SIM-ADV-0798,Salon and Beauty,2025-07,Guided setup,False,3302.93,0.911,Below 1.0x
+SIMULATED,SIM-ADV-0799,Restaurant and Cafe,2025-12,Guided setup,True,23534.14,0.947,Below 1.0x
+SIMULATED,SIM-ADV-0800,Home Services,2025-08,Self-serve,True,11016.24,4.427,Above 3.5x
+SIMULATED,SIM-ADV-0801,Coaching and Education,2025-06,Self-serve,False,3328.45,1.586,1.0x to 2.0x
+SIMULATED,SIM-ADV-0802,Restaurant and Cafe,2025-05,Self-serve,False,18095.32,1.328,1.0x to 2.0x
+SIMULATED,SIM-ADV-0803,Restaurant and Cafe,2025-06,Self-serve,False,3626.58,0.676,Below 1.0x
+SIMULATED,SIM-ADV-0804,Clinic and Healthcare,2025-08,Guided setup,False,6257.21,1.917,1.0x to 2.0x
+SIMULATED,SIM-ADV-0805,Salon and Beauty,2025-05,Guided setup,True,6059.7,1.382,1.0x to 2.0x
+SIMULATED,SIM-ADV-0806,Retail and Fashion,2025-07,Self-serve,False,3620.83,1.649,1.0x to 2.0x
+SIMULATED,SIM-ADV-0807,Clinic and Healthcare,2025-11,Self-serve,False,13434.37,1.859,1.0x to 2.0x
+SIMULATED,SIM-ADV-0808,Retail and Fashion,2025-08,Guided setup,True,7588.47,1.396,1.0x to 2.0x
+SIMULATED,SIM-ADV-0809,Home Services,2025-09,Guided setup,False,6929.33,0.948,Below 1.0x
+SIMULATED,SIM-ADV-0810,Coaching and Education,2025-10,Self-serve,False,8857.39,2.266,2.0x to 3.5x
+SIMULATED,SIM-ADV-0811,Home Services,2025-09,Guided setup,False,20756.99,6.381,Above 3.5x
+SIMULATED,SIM-ADV-0812,Salon and Beauty,2025-03,Self-serve,False,10496.73,1.526,1.0x to 2.0x
+SIMULATED,SIM-ADV-0813,Clinic and Healthcare,2025-01,Self-serve,False,12953.03,1.872,1.0x to 2.0x
+SIMULATED,SIM-ADV-0814,Clinic and Healthcare,2025-04,Guided setup,True,18009.89,4.486,Above 3.5x
+SIMULATED,SIM-ADV-0815,Retail and Fashion,2025-12,Guided setup,True,11994.61,4.172,Above 3.5x
+SIMULATED,SIM-ADV-0816,Home Services,2025-04,Guided setup,True,7224.1,1.96,1.0x to 2.0x
+SIMULATED,SIM-ADV-0817,Restaurant and Cafe,2025-05,Self-serve,False,9338.4,0.738,Below 1.0x
+SIMULATED,SIM-ADV-0818,Clinic and Healthcare,2025-02,Guided setup,True,11600.94,3.106,2.0x to 3.5x
+SIMULATED,SIM-ADV-0819,Restaurant and Cafe,2025-11,Self-serve,True,18243.45,2.553,2.0x to 3.5x
+SIMULATED,SIM-ADV-0820,Salon and Beauty,2025-06,Guided setup,False,12762.0,3.418,2.0x to 3.5x
+SIMULATED,SIM-ADV-0821,Salon and Beauty,2025-12,Guided setup,True,16521.99,0.742,Below 1.0x
+SIMULATED,SIM-ADV-0822,Salon and Beauty,2025-05,Self-serve,True,15919.27,1.313,1.0x to 2.0x
+SIMULATED,SIM-ADV-0823,Home Services,2025-12,Guided setup,True,14301.67,5.359,Above 3.5x
+SIMULATED,SIM-ADV-0824,Coaching and Education,2025-09,Self-serve,False,22341.66,1.263,1.0x to 2.0x
+SIMULATED,SIM-ADV-0825,Retail and Fashion,2025-08,Guided setup,False,21625.9,1.548,1.0x to 2.0x
+SIMULATED,SIM-ADV-0826,Clinic and Healthcare,2025-11,Self-serve,False,16615.54,1.466,1.0x to 2.0x
+SIMULATED,SIM-ADV-0827,Salon and Beauty,2025-03,Guided setup,True,30947.18,2.357,2.0x to 3.5x
+SIMULATED,SIM-ADV-0828,Salon and Beauty,2025-01,Guided setup,True,11036.56,1.671,1.0x to 2.0x
+SIMULATED,SIM-ADV-0829,Home Services,2025-09,Guided setup,False,35942.11,1.872,1.0x to 2.0x
+SIMULATED,SIM-ADV-0830,Retail and Fashion,2025-09,Guided setup,True,6748.19,4.139,Above 3.5x
+SIMULATED,SIM-ADV-0831,Salon and Beauty,2025-07,Self-serve,False,9869.42,2.892,2.0x to 3.5x
+SIMULATED,SIM-ADV-0832,Retail and Fashion,2025-01,Self-serve,False,13170.52,2.47,2.0x to 3.5x
+SIMULATED,SIM-ADV-0833,Restaurant and Cafe,2025-05,Guided setup,False,25515.59,1.132,1.0x to 2.0x
+SIMULATED,SIM-ADV-0834,Home Services,2025-08,Self-serve,True,5615.54,0.527,Below 1.0x
+SIMULATED,SIM-ADV-0835,Retail and Fashion,2025-08,Guided setup,True,23288.85,4.706,Above 3.5x
+SIMULATED,SIM-ADV-0836,Home Services,2025-10,Guided setup,True,12372.81,5.95,Above 3.5x
+SIMULATED,SIM-ADV-0837,Clinic and Healthcare,2025-06,Guided setup,True,6574.65,2.601,2.0x to 3.5x
+SIMULATED,SIM-ADV-0838,Retail and Fashion,2025-06,Guided setup,True,18820.54,3.613,Above 3.5x
+SIMULATED,SIM-ADV-0839,Coaching and Education,2025-10,Guided setup,True,23610.52,1.097,1.0x to 2.0x
+SIMULATED,SIM-ADV-0840,Home Services,2025-07,Self-serve,False,15498.94,1.554,1.0x to 2.0x
+SIMULATED,SIM-ADV-0841,Clinic and Healthcare,2025-08,Self-serve,False,14862.04,0.655,Below 1.0x
+SIMULATED,SIM-ADV-0842,Home Services,2025-12,Self-serve,False,3539.1,1.054,1.0x to 2.0x
+SIMULATED,SIM-ADV-0843,Clinic and Healthcare,2025-12,Guided setup,True,14662.66,1.417,1.0x to 2.0x
+SIMULATED,SIM-ADV-0844,Retail and Fashion,2025-05,Self-serve,True,5860.38,1.932,1.0x to 2.0x
+SIMULATED,SIM-ADV-0845,Coaching and Education,2025-03,Self-serve,False,16156.49,2.765,2.0x to 3.5x
+SIMULATED,SIM-ADV-0846,Salon and Beauty,2025-03,Self-serve,False,6291.32,1.095,1.0x to 2.0x
+SIMULATED,SIM-ADV-0847,Restaurant and Cafe,2025-04,Guided setup,False,7677.26,1.432,1.0x to 2.0x
+SIMULATED,SIM-ADV-0848,Retail and Fashion,2025-03,Guided setup,True,6861.48,2.006,2.0x to 3.5x
+SIMULATED,SIM-ADV-0849,Restaurant and Cafe,2025-09,Guided setup,True,18697.83,2.613,2.0x to 3.5x
+SIMULATED,SIM-ADV-0850,Clinic and Healthcare,2025-06,Guided setup,True,8031.3,3.793,Above 3.5x
+SIMULATED,SIM-ADV-0851,Restaurant and Cafe,2025-08,Guided setup,True,9230.93,1.443,1.0x to 2.0x
+SIMULATED,SIM-ADV-0852,Restaurant and Cafe,2025-10,Self-serve,False,5706.8,1.018,1.0x to 2.0x
+SIMULATED,SIM-ADV-0853,Salon and Beauty,2025-11,Self-serve,False,31207.9,1.647,1.0x to 2.0x
+SIMULATED,SIM-ADV-0854,Restaurant and Cafe,2025-02,Self-serve,True,5386.92,3.75,Above 3.5x
+SIMULATED,SIM-ADV-0855,Home Services,2025-06,Guided setup,False,22073.25,3.656,Above 3.5x
+SIMULATED,SIM-ADV-0856,Restaurant and Cafe,2025-04,Self-serve,False,11615.99,2.147,2.0x to 3.5x
+SIMULATED,SIM-ADV-0857,Home Services,2025-09,Guided setup,True,29644.51,2.735,2.0x to 3.5x
+SIMULATED,SIM-ADV-0858,Clinic and Healthcare,2025-04,Guided setup,True,69149.12,6.044,Above 3.5x
+SIMULATED,SIM-ADV-0859,Restaurant and Cafe,2025-09,Guided setup,False,12654.91,1.569,1.0x to 2.0x
+SIMULATED,SIM-ADV-0860,Restaurant and Cafe,2025-12,Guided setup,True,16153.52,2.198,2.0x to 3.5x
+SIMULATED,SIM-ADV-0861,Home Services,2025-06,Self-serve,True,20832.21,3.516,Above 3.5x
+SIMULATED,SIM-ADV-0862,Restaurant and Cafe,2025-01,Self-serve,False,10070.36,2.205,2.0x to 3.5x
+SIMULATED,SIM-ADV-0863,Retail and Fashion,2025-04,Self-serve,False,6993.24,0.533,Below 1.0x
+SIMULATED,SIM-ADV-0864,Salon and Beauty,2025-04,Self-serve,False,13926.74,2.526,2.0x to 3.5x
+SIMULATED,SIM-ADV-0865,Home Services,2025-04,Self-serve,False,7902.49,1.92,1.0x to 2.0x
+SIMULATED,SIM-ADV-0866,Retail and Fashion,2025-11,Guided setup,False,31425.77,2.905,2.0x to 3.5x
+SIMULATED,SIM-ADV-0867,Coaching and Education,2025-10,Guided setup,True,14016.92,1.005,1.0x to 2.0x
+SIMULATED,SIM-ADV-0868,Coaching and Education,2025-04,Self-serve,True,26197.73,4.442,Above 3.5x
+SIMULATED,SIM-ADV-0869,Salon and Beauty,2025-02,Self-serve,True,21363.73,1.639,1.0x to 2.0x
+SIMULATED,SIM-ADV-0870,Retail and Fashion,2025-10,Guided setup,True,14367.47,1.223,1.0x to 2.0x
+SIMULATED,SIM-ADV-0871,Home Services,2025-01,Guided setup,False,23733.61,1.869,1.0x to 2.0x
+SIMULATED,SIM-ADV-0872,Home Services,2025-05,Guided setup,False,17461.81,0.506,Below 1.0x
+SIMULATED,SIM-ADV-0873,Coaching and Education,2025-06,Self-serve,False,25724.1,1.471,1.0x to 2.0x
+SIMULATED,SIM-ADV-0874,Clinic and Healthcare,2025-03,Self-serve,False,14831.37,2.281,2.0x to 3.5x
+SIMULATED,SIM-ADV-0875,Home Services,2025-05,Guided setup,True,21740.24,7.661,Above 3.5x
+SIMULATED,SIM-ADV-0876,Home Services,2025-12,Self-serve,False,15938.08,1.578,1.0x to 2.0x
+SIMULATED,SIM-ADV-0877,Retail and Fashion,2025-11,Self-serve,False,22259.8,2.238,2.0x to 3.5x
+SIMULATED,SIM-ADV-0878,Restaurant and Cafe,2025-11,Self-serve,True,7731.62,2.133,2.0x to 3.5x
+SIMULATED,SIM-ADV-0879,Salon and Beauty,2025-05,Self-serve,True,7777.55,3.74,Above 3.5x
+SIMULATED,SIM-ADV-0880,Restaurant and Cafe,2025-02,Guided setup,True,8886.69,0.684,Below 1.0x
+SIMULATED,SIM-ADV-0881,Coaching and Education,2025-10,Guided setup,True,6786.1,5.248,Above 3.5x
+SIMULATED,SIM-ADV-0882,Coaching and Education,2025-08,Self-serve,False,18905.32,2.582,2.0x to 3.5x
+SIMULATED,SIM-ADV-0883,Clinic and Healthcare,2025-04,Self-serve,True,8752.13,1.083,1.0x to 2.0x
+SIMULATED,SIM-ADV-0884,Coaching and Education,2025-02,Self-serve,True,44303.57,4.538,Above 3.5x
+SIMULATED,SIM-ADV-0885,Salon and Beauty,2025-01,Guided setup,False,10750.66,1.93,1.0x to 2.0x
+SIMULATED,SIM-ADV-0886,Retail and Fashion,2025-05,Self-serve,True,19097.09,4.116,Above 3.5x
+SIMULATED,SIM-ADV-0887,Restaurant and Cafe,2025-05,Self-serve,True,10312.59,4.889,Above 3.5x
+SIMULATED,SIM-ADV-0888,Clinic and Healthcare,2025-02,Self-serve,False,19474.56,3.231,2.0x to 3.5x
+SIMULATED,SIM-ADV-0889,Restaurant and Cafe,2025-09,Self-serve,False,15956.03,2.491,2.0x to 3.5x
+SIMULATED,SIM-ADV-0890,Retail and Fashion,2025-09,Self-serve,False,10424.02,2.088,2.0x to 3.5x
+SIMULATED,SIM-ADV-0891,Retail and Fashion,2025-10,Self-serve,True,10717.66,3.525,Above 3.5x
+SIMULATED,SIM-ADV-0892,Restaurant and Cafe,2025-07,Guided setup,True,31040.27,2.263,2.0x to 3.5x
+SIMULATED,SIM-ADV-0893,Salon and Beauty,2025-02,Self-serve,False,4108.19,0.599,Below 1.0x
+SIMULATED,SIM-ADV-0894,Salon and Beauty,2025-04,Self-serve,True,13806.49,2.309,2.0x to 3.5x
+SIMULATED,SIM-ADV-0895,Restaurant and Cafe,2025-03,Guided setup,True,9664.76,4.338,Above 3.5x
+SIMULATED,SIM-ADV-0896,Home Services,2025-05,Self-serve,False,5819.64,0.789,Below 1.0x
+SIMULATED,SIM-ADV-0897,Clinic and Healthcare,2025-12,Guided setup,False,33077.48,2.845,2.0x to 3.5x
+SIMULATED,SIM-ADV-0898,Salon and Beauty,2025-04,Guided setup,False,37884.24,1.253,1.0x to 2.0x
+SIMULATED,SIM-ADV-0899,Retail and Fashion,2025-05,Guided setup,False,21165.58,1.646,1.0x to 2.0x
+SIMULATED,SIM-ADV-0900,Restaurant and Cafe,2025-10,Self-serve,False,10128.11,3.137,2.0x to 3.5x
+SIMULATED,SIM-ADV-0901,Home Services,2025-07,Guided setup,True,15393.57,9.674,Above 3.5x
+SIMULATED,SIM-ADV-0902,Restaurant and Cafe,2025-03,Guided setup,False,7223.81,3.717,Above 3.5x
+SIMULATED,SIM-ADV-0903,Salon and Beauty,2025-07,Guided setup,True,18545.51,1.581,1.0x to 2.0x
+SIMULATED,SIM-ADV-0904,Retail and Fashion,2025-08,Self-serve,False,7205.11,0.732,Below 1.0x
+SIMULATED,SIM-ADV-0905,Salon and Beauty,2025-02,Guided setup,False,19410.78,2.856,2.0x to 3.5x
+SIMULATED,SIM-ADV-0906,Retail and Fashion,2025-09,Guided setup,True,15780.58,3.157,2.0x to 3.5x
+SIMULATED,SIM-ADV-0907,Coaching and Education,2025-07,Self-serve,False,11382.61,1.9,1.0x to 2.0x
+SIMULATED,SIM-ADV-0908,Salon and Beauty,2025-04,Guided setup,False,7500.84,2.01,2.0x to 3.5x
+SIMULATED,SIM-ADV-0909,Coaching and Education,2025-02,Self-serve,False,11397.59,1.813,1.0x to 2.0x
+SIMULATED,SIM-ADV-0910,Restaurant and Cafe,2025-03,Self-serve,False,8987.77,2.36,2.0x to 3.5x
+SIMULATED,SIM-ADV-0911,Salon and Beauty,2025-09,Guided setup,True,7322.6,2.684,2.0x to 3.5x
+SIMULATED,SIM-ADV-0912,Salon and Beauty,2025-02,Self-serve,False,19717.16,0.858,Below 1.0x
+SIMULATED,SIM-ADV-0913,Salon and Beauty,2025-03,Guided setup,False,9444.6,1.311,1.0x to 2.0x
+SIMULATED,SIM-ADV-0914,Home Services,2025-01,Self-serve,False,22101.37,1.148,1.0x to 2.0x
+SIMULATED,SIM-ADV-0915,Clinic and Healthcare,2025-01,Self-serve,False,10798.91,0.711,Below 1.0x
+SIMULATED,SIM-ADV-0916,Coaching and Education,2025-07,Self-serve,False,16995.65,1.368,1.0x to 2.0x
+SIMULATED,SIM-ADV-0917,Clinic and Healthcare,2025-01,Self-serve,False,14749.66,1.698,1.0x to 2.0x
+SIMULATED,SIM-ADV-0918,Home Services,2025-02,Guided setup,True,25284.52,4.174,Above 3.5x
+SIMULATED,SIM-ADV-0919,Coaching and Education,2025-07,Self-serve,False,13371.01,0.714,Below 1.0x
+SIMULATED,SIM-ADV-0920,Home Services,2025-03,Guided setup,True,13632.58,3.168,2.0x to 3.5x
+SIMULATED,SIM-ADV-0921,Restaurant and Cafe,2025-04,Self-serve,False,24924.02,4.275,Above 3.5x
+SIMULATED,SIM-ADV-0922,Retail and Fashion,2025-02,Self-serve,False,12710.76,8.547,Above 3.5x
+SIMULATED,SIM-ADV-0923,Clinic and Healthcare,2025-05,Guided setup,True,14819.7,2.726,2.0x to 3.5x
+SIMULATED,SIM-ADV-0924,Restaurant and Cafe,2025-10,Self-serve,True,4516.24,4.135,Above 3.5x
+SIMULATED,SIM-ADV-0925,Home Services,2025-02,Self-serve,False,7644.71,2.446,2.0x to 3.5x
+SIMULATED,SIM-ADV-0926,Coaching and Education,2025-11,Self-serve,False,3321.08,1.554,1.0x to 2.0x
+SIMULATED,SIM-ADV-0927,Clinic and Healthcare,2025-05,Self-serve,True,9990.04,2.0,2.0x to 3.5x
+SIMULATED,SIM-ADV-0928,Coaching and Education,2025-07,Guided setup,False,13189.23,0.88,Below 1.0x
+SIMULATED,SIM-ADV-0929,Retail and Fashion,2025-07,Guided setup,False,10978.36,4.1,Above 3.5x
+SIMULATED,SIM-ADV-0930,Salon and Beauty,2025-11,Guided setup,True,21650.69,0.761,Below 1.0x
+SIMULATED,SIM-ADV-0931,Clinic and Healthcare,2025-02,Self-serve,False,32609.91,7.611,Above 3.5x
+SIMULATED,SIM-ADV-0932,Coaching and Education,2025-09,Guided setup,False,7577.28,1.763,1.0x to 2.0x
+SIMULATED,SIM-ADV-0933,Restaurant and Cafe,2025-05,Guided setup,False,13927.97,6.975,Above 3.5x
+SIMULATED,SIM-ADV-0934,Salon and Beauty,2025-06,Self-serve,False,13539.09,0.514,Below 1.0x
+SIMULATED,SIM-ADV-0935,Restaurant and Cafe,2025-12,Self-serve,False,26930.48,1.358,1.0x to 2.0x
+SIMULATED,SIM-ADV-0936,Home Services,2025-12,Guided setup,True,5709.81,2.781,2.0x to 3.5x
+SIMULATED,SIM-ADV-0937,Salon and Beauty,2025-08,Self-serve,True,2780.66,7.13,Above 3.5x
+SIMULATED,SIM-ADV-0938,Salon and Beauty,2025-09,Self-serve,False,21632.4,0.972,Below 1.0x
+SIMULATED,SIM-ADV-0939,Clinic and Healthcare,2025-06,Self-serve,False,27635.51,2.556,2.0x to 3.5x
+SIMULATED,SIM-ADV-0940,Salon and Beauty,2025-10,Self-serve,False,9499.8,2.351,2.0x to 3.5x
+SIMULATED,SIM-ADV-0941,Restaurant and Cafe,2025-06,Guided setup,True,10751.22,2.354,2.0x to 3.5x
+SIMULATED,SIM-ADV-0942,Clinic and Healthcare,2025-03,Self-serve,False,9780.59,2.486,2.0x to 3.5x
+SIMULATED,SIM-ADV-0943,Retail and Fashion,2025-11,Self-serve,False,17016.85,3.09,2.0x to 3.5x
+SIMULATED,SIM-ADV-0944,Coaching and Education,2025-10,Guided setup,True,2362.21,11.171,Above 3.5x
+SIMULATED,SIM-ADV-0945,Salon and Beauty,2025-02,Guided setup,True,4511.05,4.02,Above 3.5x
+SIMULATED,SIM-ADV-0946,Retail and Fashion,2025-10,Self-serve,False,17224.33,1.226,1.0x to 2.0x
+SIMULATED,SIM-ADV-0947,Clinic and Healthcare,2025-07,Guided setup,False,5982.58,2.196,2.0x to 3.5x
+SIMULATED,SIM-ADV-0948,Salon and Beauty,2025-05,Self-serve,False,9125.2,1.258,1.0x to 2.0x
+SIMULATED,SIM-ADV-0949,Coaching and Education,2025-10,Self-serve,True,13957.64,0.239,Below 1.0x
+SIMULATED,SIM-ADV-0950,Clinic and Healthcare,2025-01,Guided setup,True,5716.54,1.53,1.0x to 2.0x
+SIMULATED,SIM-ADV-0951,Home Services,2025-06,Guided setup,False,8011.5,1.869,1.0x to 2.0x
+SIMULATED,SIM-ADV-0952,Clinic and Healthcare,2025-09,Self-serve,True,17722.88,1.662,1.0x to 2.0x
+SIMULATED,SIM-ADV-0953,Salon and Beauty,2025-12,Self-serve,False,13606.98,2.791,2.0x to 3.5x
+SIMULATED,SIM-ADV-0954,Coaching and Education,2025-12,Self-serve,True,12946.34,1.808,1.0x to 2.0x
+SIMULATED,SIM-ADV-0955,Restaurant and Cafe,2025-09,Self-serve,False,12777.34,3.947,Above 3.5x
+SIMULATED,SIM-ADV-0956,Retail and Fashion,2025-12,Guided setup,False,13145.18,1.538,1.0x to 2.0x
+SIMULATED,SIM-ADV-0957,Home Services,2025-05,Guided setup,True,14145.11,2.699,2.0x to 3.5x
+SIMULATED,SIM-ADV-0958,Retail and Fashion,2025-08,Self-serve,True,8895.0,4.122,Above 3.5x
+SIMULATED,SIM-ADV-0959,Salon and Beauty,2025-03,Self-serve,False,16688.1,1.742,1.0x to 2.0x
+SIMULATED,SIM-ADV-0960,Retail and Fashion,2025-06,Self-serve,False,13823.85,1.418,1.0x to 2.0x
+SIMULATED,SIM-ADV-0961,Retail and Fashion,2025-02,Guided setup,False,5997.46,1.252,1.0x to 2.0x
+SIMULATED,SIM-ADV-0962,Restaurant and Cafe,2025-08,Self-serve,False,12489.86,1.051,1.0x to 2.0x
+SIMULATED,SIM-ADV-0963,Clinic and Healthcare,2025-04,Self-serve,False,33963.94,4.369,Above 3.5x
+SIMULATED,SIM-ADV-0964,Restaurant and Cafe,2025-11,Guided setup,False,4910.91,0.553,Below 1.0x
+SIMULATED,SIM-ADV-0965,Coaching and Education,2025-06,Self-serve,False,8377.45,1.722,1.0x to 2.0x
+SIMULATED,SIM-ADV-0966,Restaurant and Cafe,2025-11,Guided setup,False,6471.65,4.142,Above 3.5x
+SIMULATED,SIM-ADV-0967,Home Services,2025-07,Self-serve,True,10677.43,2.504,2.0x to 3.5x
+SIMULATED,SIM-ADV-0968,Retail and Fashion,2025-05,Self-serve,False,15180.42,1.271,1.0x to 2.0x
+SIMULATED,SIM-ADV-0969,Coaching and Education,2025-02,Guided setup,False,5973.11,2.072,2.0x to 3.5x
+SIMULATED,SIM-ADV-0970,Restaurant and Cafe,2025-06,Guided setup,True,19323.6,2.63,2.0x to 3.5x
+SIMULATED,SIM-ADV-0971,Home Services,2025-06,Guided setup,True,6474.48,1.953,1.0x to 2.0x
+SIMULATED,SIM-ADV-0972,Clinic and Healthcare,2025-12,Guided setup,False,26648.19,1.346,1.0x to 2.0x
+SIMULATED,SIM-ADV-0973,Restaurant and Cafe,2025-06,Guided setup,True,11611.63,2.995,2.0x to 3.5x
+SIMULATED,SIM-ADV-0974,Restaurant and Cafe,2025-08,Self-serve,True,11040.32,3.859,Above 3.5x
+SIMULATED,SIM-ADV-0975,Salon and Beauty,2025-04,Guided setup,True,22769.32,2.227,2.0x to 3.5x
+SIMULATED,SIM-ADV-0976,Clinic and Healthcare,2025-04,Self-serve,False,6981.62,0.794,Below 1.0x
+SIMULATED,SIM-ADV-0977,Retail and Fashion,2025-12,Guided setup,False,21177.14,2.377,2.0x to 3.5x
+SIMULATED,SIM-ADV-0978,Retail and Fashion,2025-03,Self-serve,False,9732.0,2.093,2.0x to 3.5x
+SIMULATED,SIM-ADV-0979,Clinic and Healthcare,2025-01,Self-serve,False,20689.55,2.485,2.0x to 3.5x
+SIMULATED,SIM-ADV-0980,Restaurant and Cafe,2025-02,Guided setup,False,10785.3,7.108,Above 3.5x
+SIMULATED,SIM-ADV-0981,Retail and Fashion,2025-08,Guided setup,True,5436.53,1.761,1.0x to 2.0x
+SIMULATED,SIM-ADV-0982,Coaching and Education,2025-02,Guided setup,True,29353.12,4.636,Above 3.5x
+SIMULATED,SIM-ADV-0983,Coaching and Education,2025-08,Self-serve,False,7768.67,1.936,1.0x to 2.0x
+SIMULATED,SIM-ADV-0984,Salon and Beauty,2025-11,Self-serve,False,24401.89,3.053,2.0x to 3.5x
+SIMULATED,SIM-ADV-0985,Salon and Beauty,2025-03,Self-serve,True,31841.13,1.559,1.0x to 2.0x
+SIMULATED,SIM-ADV-0986,Home Services,2025-09,Guided setup,True,18326.61,1.842,1.0x to 2.0x
+SIMULATED,SIM-ADV-0987,Restaurant and Cafe,2025-05,Self-serve,False,5696.07,0.842,Below 1.0x
+SIMULATED,SIM-ADV-0988,Clinic and Healthcare,2025-05,Guided setup,False,10024.13,0.805,Below 1.0x
+SIMULATED,SIM-ADV-0989,Salon and Beauty,2025-05,Guided setup,True,36552.56,6.346,Above 3.5x
+SIMULATED,SIM-ADV-0990,Home Services,2025-09,Self-serve,False,10304.52,0.531,Below 1.0x
+SIMULATED,SIM-ADV-0991,Home Services,2025-11,Self-serve,False,9070.16,0.975,Below 1.0x
+SIMULATED,SIM-ADV-0992,Restaurant and Cafe,2025-02,Self-serve,False,8099.28,0.843,Below 1.0x
+SIMULATED,SIM-ADV-0993,Retail and Fashion,2025-11,Guided setup,False,9288.79,1.205,1.0x to 2.0x
+SIMULATED,SIM-ADV-0994,Clinic and Healthcare,2025-08,Self-serve,False,20071.08,2.231,2.0x to 3.5x
+SIMULATED,SIM-ADV-0995,Coaching and Education,2025-11,Self-serve,False,14683.28,2.139,2.0x to 3.5x
+SIMULATED,SIM-ADV-0996,Restaurant and Cafe,2025-07,Self-serve,True,6418.82,3.636,Above 3.5x
+SIMULATED,SIM-ADV-0997,Coaching and Education,2025-01,Guided setup,False,33198.04,0.655,Below 1.0x
+SIMULATED,SIM-ADV-0998,Coaching and Education,2025-04,Guided setup,True,12818.99,1.904,1.0x to 2.0x
+SIMULATED,SIM-ADV-0999,Home Services,2025-08,Self-serve,False,16823.92,1.629,1.0x to 2.0x
+SIMULATED,SIM-ADV-1000,Retail and Fashion,2025-11,Self-serve,False,7835.31,0.484,Below 1.0x

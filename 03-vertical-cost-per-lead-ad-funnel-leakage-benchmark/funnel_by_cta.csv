@@ -1,0 +1,5 @@
+data_label,cta,campaigns,spend_inr,impressions,clicks,landing_views,leads,qualified_leads,ctr_pct,click_to_view_pct,view_to_lead_pct,qualification_pct,impression_to_lead_pct,cost_per_lead_inr,cost_per_qualified_lead_inr
+SIMULATED,WhatsApp,581,6185486.63,31513359,471240,388438,37183,19976,1.495,82.429,9.572,53.723,0.118,166.353,309.646
+SIMULATED,Book Now,296,3058630.81,16035139,231592,193509,16887,9069,1.444,83.556,8.727,53.704,0.105,181.123,337.262
+SIMULATED,Call Now,327,3563982.51,19067562,271600,222693,17896,9632,1.424,81.993,8.036,53.822,0.094,199.15,370.015
+SIMULATED,Learn More,296,3050212.7,15081407,209046,173396,8774,4804,1.386,82.946,5.06,54.753,0.058,347.642,634.932

@@ -1,0 +1,5 @@
+data_label,first_month_roas_band,advertisers,share_of_advertisers_pct,avg_first_month_spend_inr,retention_month3_pct,retention_month6_pct,retention_month12_pct,avg_month7_spend_survivors_inr,spend_expansion_index_month7,avg_12m_cumulative_spend_inr,total_12m_spend_inr
+SIMULATED,Below 1.0x,184,18.4,12547.7,46.7,34.2,14.1,8320.45,0.663,49571.11,9121083.96
+SIMULATED,1.0x to 2.0x,380,38.0,14745.88,66.8,53.9,38.9,15418.02,1.046,110354.16,41934579.98
+SIMULATED,2.0x to 3.5x,259,25.9,14188.4,85.7,76.4,61.8,17540.32,1.236,160800.38,41647298.97
+SIMULATED,Above 3.5x,177,17.7,13952.32,94.9,91.0,82.5,18786.07,1.346,200518.48,35491770.52

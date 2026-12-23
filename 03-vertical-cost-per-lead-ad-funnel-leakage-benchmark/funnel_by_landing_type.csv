@@ -1,0 +1,5 @@
+data_label,landing_type,campaigns,spend_inr,impressions,clicks,landing_views,leads,qualified_leads,ctr_pct,click_to_view_pct,view_to_lead_pct,qualification_pct,impression_to_lead_pct,cost_per_lead_inr,cost_per_qualified_lead_inr
+SIMULATED,WhatsApp chat,567,5933591.44,30576132,452793,416342,39525,21221,1.481,91.95,9.493,53.69,0.129,150.122,279.609
+SIMULATED,Instant lead form,406,4363611.42,22587730,325156,282434,22667,12378,1.44,86.861,8.026,54.608,0.1,192.509,352.53
+SIMULATED,Click to call,150,1580135.55,8287956,123092,103689,7360,3841,1.485,84.237,7.098,52.188,0.089,214.692,411.387
+SIMULATED,Website landing page,377,3980974.24,20245649,282437,175571,11188,6041,1.395,62.163,6.372,53.995,0.055,355.825,658.993

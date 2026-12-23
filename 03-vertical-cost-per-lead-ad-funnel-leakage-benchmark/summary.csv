@@ -1,0 +1,36 @@
+metric,value
+data_label,SIMULATED
+seed,20261225
+campaigns,1500
+total_spend_inr,15858312.65
+impressions,81697467
+clicks,1183478
+landing_views,978036
+leads,80740
+qualified_leads,43481
+blended_ctr_pct,1.449
+blended_click_to_view_pct,82.64
+blended_view_to_lead_pct,8.26
+blended_qualification_pct,53.85
+blended_cost_per_lead_inr,196.41
+blended_cost_per_qualified_lead_inr,364.72
+cheapest_vertical,Restaurant and Cafe
+cheapest_vertical_cpl_inr,96.135
+priciest_vertical,Real Estate
+priciest_vertical_cpl_inr,1717.175
+cpl_multiple_priciest_to_cheapest,17.86
+best_landing_type,WhatsApp chat
+best_landing_cpl_inr,150.122
+website_click_to_view_pct,62.163
+website_cpl_inr,355.825
+whatsapp_cta_cpl_inr,166.353
+learn_more_cta_cpl_inr,347.642
+campaigns_with_zero_leads,16
+scenario_landing_fix_extra_leads,4490.5
+scenario_landing_fix_cpl_reduction_pct,5.27
+scenario_cta_fix_extra_leads,7896.5
+scenario_form_fix_extra_leads,2768.2
+scenario_combined_extra_leads,15155.2
+scenario_combined_extra_leads_pct,18.77
+scenario_combined_new_cpl_inr,165.37
+scenario_combined_cpl_reduction_pct,15.8

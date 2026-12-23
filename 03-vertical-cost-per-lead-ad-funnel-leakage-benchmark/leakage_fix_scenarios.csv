@@ -1,0 +1,5 @@
+data_label,scenario,affected_spend_inr,extra_leads_same_spend,extra_leads_pct,new_blended_cpl_inr,cpl_reduction_pct
+SIMULATED,Fix website landing click-to-view leakage to instant-form level,3980974.24,4490.5,5.56,186.06,5.27
+SIMULATED,Replace Learn More CTA with WhatsApp CTA performance,3050212.7,7896.5,9.78,178.91,8.91
+SIMULATED,Shorten 7+ field lead forms to 2-field performance,943744.85,2768.2,3.43,189.9,3.31
+SIMULATED,"All three fixes combined (simple sum, overlaps not removed)",,15155.2,18.77,165.37,15.8

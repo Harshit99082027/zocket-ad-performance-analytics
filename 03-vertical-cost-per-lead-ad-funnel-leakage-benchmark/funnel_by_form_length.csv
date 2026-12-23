@@ -1,0 +1,5 @@
+data_label,form_length,campaigns,spend_inr,impressions,clicks,landing_views,leads,qualified_leads,ctr_pct,click_to_view_pct,view_to_lead_pct,qualification_pct,impression_to_lead_pct,cost_per_lead_inr,cost_per_qualified_lead_inr
+SIMULATED,2 fields,173,1913690.69,9902787,138125,120585,11709,6366,1.395,87.301,9.71,54.368,0.118,163.438,300.611
+SIMULATED,4 fields,145,1506175.88,7524821,112664,96686,7319,4068,1.497,85.818,7.57,55.581,0.097,205.79,370.25
+SIMULATED,7+ fields,88,943744.85,5160122,74367,65163,3639,1944,1.441,87.624,5.584,53.421,0.071,259.342,485.465
+SIMULATED,Not applicable,1094,11494701.23,59109737,858322,695602,58073,31103,1.452,81.042,8.349,53.558,0.098,197.935,369.569

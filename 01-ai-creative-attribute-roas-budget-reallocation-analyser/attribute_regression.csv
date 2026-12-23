@@ -1,0 +1,20 @@
+data_label,term,coefficient,approx_pct_effect_on_roas
+SIMULATED,intercept,-1.1053,-66.9
+SIMULATED,log_spend,0.1565,16.9
+SIMULATED,offer_shown,0.151,16.3
+SIMULATED,creative_format_Product demo video,0.5128,67.0
+SIMULATED,creative_format_Static image,-0.3434,-29.1
+SIMULATED,creative_format_UGC-style video,0.815,125.9
+SIMULATED,hook_type_Price-led,-0.506,-39.7
+SIMULATED,hook_type_Problem-led,-0.4157,-34.0
+SIMULATED,hook_type_Testimonial,-0.1916,-17.4
+SIMULATED,cta_Learn More,-0.4251,-34.6
+SIMULATED,cta_Shop Now,0.1349,14.4
+SIMULATED,cta_WhatsApp,0.2673,30.6
+SIMULATED,language_Hindi,0.1782,19.5
+SIMULATED,language_Hinglish,0.2578,29.4
+SIMULATED,vertical_Coaching and Education,0.1139,12.1
+SIMULATED,vertical_Home Services,0.4542,57.5
+SIMULATED,vertical_Restaurant and Cafe,0.2317,26.1
+SIMULATED,vertical_Retail and Fashion,0.3485,41.7
+SIMULATED,vertical_Salon and Beauty,0.4183,51.9
